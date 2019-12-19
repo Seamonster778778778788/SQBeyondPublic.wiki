@@ -26,6 +26,7 @@
 * Ship Types
 * Block HP
 * Ship Modules
+* Ship Protection
 
 
 ***
