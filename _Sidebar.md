@@ -13,6 +13,9 @@
 
 ## Towns and Settlements
 
+* Towny
+* Nations
+
 
 ***
 
