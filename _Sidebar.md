@@ -18,6 +18,10 @@
 
 ## Ships
 
+* Ship Types
+* Block HP
+* Ship Modules
+
 
 ***
 
@@ -40,7 +44,14 @@
 
 ***
 
-## Machines
+## Technology
+
+* SQTech
+* Replicators
+* Blueprints 
+* The Forge
+* Blasters
+* Cryopods
 
 
 ***
@@ -49,7 +60,6 @@
 
 
 ***
-
 
 
 
