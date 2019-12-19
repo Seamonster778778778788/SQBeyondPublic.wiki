@@ -1,0 +1,1 @@
+Systems are parts of the space map that hold planets, a Star, and one or more stations (<—- if that still doesn’t have a link hooked up to it, harass me, Jarkyc, about it). Every server restart, planets will revolve around the star on their orbital path. Systems also may have slipgates (<—— if that’s not hooked up to a link tell me to fix it). 
