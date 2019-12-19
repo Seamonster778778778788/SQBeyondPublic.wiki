@@ -1,4 +1,4 @@
-## StarQuest
+## StarQuest Basics
 
 * [Home](https://github.com/GingerWalnut/SQBeyondPublic/wiki)
 * [Dynmap](http://www.spacebeaverstudios.com:8123)
@@ -6,6 +6,8 @@
 * [Discord](https://discordapp.com/invite/0tUluUyNrchydOIb)
 * [Resource Packs](http://www.spacebeaverstudios.com/resources)
 * [Store](https://whirlwindgames.enjin.com/store)
+* Rules
+* How to fly
 
 
 ***
