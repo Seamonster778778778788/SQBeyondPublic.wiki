@@ -6,7 +6,7 @@
 * [Discord](https://discordapp.com/invite/0tUluUyNrchydOIb)
 * [Resource Packs](http://www.spacebeaverstudios.com/resources)
 * [Store](https://whirlwindgames.enjin.com/store)
-* Rules
+* [Rules](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rules)
 * How to fly
 
 
