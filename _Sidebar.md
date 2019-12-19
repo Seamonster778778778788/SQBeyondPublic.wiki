@@ -49,6 +49,7 @@
 * SQMarkets
 * Contracts
 * Stations
+* Corporations
 
 ***
 
