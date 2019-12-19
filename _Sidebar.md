@@ -44,7 +44,7 @@
 * Ashlan
 * OneThatTiatNeedsToFix
 
-* Rogue Planets
+* [Rogue Planets ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rogue-Planets)
 
 ***
 
