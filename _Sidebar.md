@@ -64,6 +64,14 @@
 
 ## Anomalies
 
+* Wormholes
+* Dust Storms
+* Static Storms
+* Gas Clouds
+* Nano-minefields
+* Energy Fields
+* Abandoned Stations & Ships
+
 
 ***
 
