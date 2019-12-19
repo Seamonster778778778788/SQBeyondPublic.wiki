@@ -8,7 +8,8 @@
 * [Store](https://whirlwindgames.enjin.com/store)
 * [Rules](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rules)
 * How to fly
-
+* [Twitter](https://twitter.com/SpaceBeaverSTU)
+* [YouTube](https://www.youtube.com/channel/UCGxApWyShU25G9L_qjGTI6A)
 
 ***
 
