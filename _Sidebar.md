@@ -43,7 +43,7 @@
 * Regalis 
 * Quillaire
 * Ashlan
-* OneThatTiatNeedsToFix
+* Narayan
 
 * [Rogue Planets ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rogue-Planets)
 
