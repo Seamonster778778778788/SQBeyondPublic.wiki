@@ -26,6 +26,13 @@
 * [About Systems ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Systems)
 * [About Planets](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Planets)
 
+* Yavan
+* Usan
+* Regalis 
+* Quillaire
+* Ashlan
+* OneThatTiatNeedsToFix
+
 ***
 
 ## Economics
