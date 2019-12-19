@@ -66,7 +66,7 @@
 * The Forge
 * Blasters
 * Cryopods
-* [Slip Gates](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Slip-Gates
+* [Slip Gates](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Slip-Gates)
 
 
 ***
