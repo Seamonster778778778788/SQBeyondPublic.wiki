@@ -1,0 +1,1 @@
+Rangers are people who are not apart of a town. They tend to be nomads moving from planet to planet and living off of resources they find rather than farms. I’m order to give rangers some form of protection, they can use [ship shields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Protectiion. The gentlemen’s rule of SQ is to not kill rangers unless you are provoked. 
