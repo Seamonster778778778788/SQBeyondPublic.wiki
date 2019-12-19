@@ -17,7 +17,7 @@
 
 * Towny
 * Nations
-* Rangers
+* [Rangers](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rangers)
 
 ***
 
@@ -26,7 +26,7 @@
 * Ship Types
 * Block HP
 * Ship Modules
-* Ship Protection
+* [Ship Protection](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Protection)
 
 
 ***
