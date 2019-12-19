@@ -47,8 +47,7 @@ Gentlemen's Rule: Try not to kill or harass rangers too much. This is not an off
 18. You can use Schematica as long as it is on the default settings or slower and it is within your own faction
 19. Do not steal from ships parked at stations or spawn
 
-** 
-All rules are subject to their intention and not their specific wording. We reserve the right to interpret and add to (or change) these rules at any time. "Rule Lawyering" is generally a bad idea. If you are unsure if something is against the rules, ask a staff member or just don't do it.**
+**All rules are subject to their intention and not their specific wording. We reserve the right to interpret and add to (or change) these rules at any time. "Rule Lawyering" is generally a bad idea. If you are unsure if something is against the rules, ask a staff member or just don't do it.**
 
 
 
