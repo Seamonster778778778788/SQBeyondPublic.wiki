@@ -51,10 +51,10 @@
    * [Hylon](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Regalis#hylon)
    * [Erilon](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Regalis#erilon)
 * [Quillaire ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Quillaire)
-   * Sabaka
-   * Avaquo 
-   * Arenstad
-* Ashlan
+   * [Sabaka](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Quillaire#sabaka)
+   * [Avaquo](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Quillaire#avaquo) 
+   * [Arenstad](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Quillaire#arenstad)
+* [Ashlan](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ashlan)
    * Quillion
       * Cueneva
    * Canora
