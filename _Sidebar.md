@@ -39,9 +39,9 @@
 * [About Moons](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Moons)
 
 * [Yavan](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan)
-   * Beskytt 
-   * Radawii 
-   * Yavar
+   *  [Beskytt](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#beskytt)
+   * [Radawii](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#radawii)
+   * [Yavar](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#yavar)
 * Usan
    * Cetallion
    * Izifo
