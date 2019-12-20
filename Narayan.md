@@ -10,6 +10,10 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Trees:** Glowstone (Spruce base, glowstone leaves)
 
+| Crop | Growth Rate | 
+| :---: | :---: | 
+| Nether Wart | 3/4 |
+
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
 | Quartz | Normal |
@@ -23,6 +27,11 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 **Hostile Mobs:** Husk, Silverfish
 
 **Trees:** Oak
+
+| Crop | Growth Rate |
+| :---: | :---: |
+| Cactus | 3/4 |
+| Sugar Cane |3/5 |
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
@@ -39,6 +48,10 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Trees:** Spruce, Oak
 
+| Crop | Growth Rate |
+| :---: | :---: |
+| Beetroots | Normal |
+
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
 | Gold | Very Low |
@@ -53,6 +66,10 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 **Hostile Mobs: Stray
 
 **Trees:** None
+
+| Crop | Growth Rate |
+| :---: | :---: |
+| NONE | NONE |
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
