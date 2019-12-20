@@ -17,7 +17,7 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 | Battleship | 3.1k-4k | 50% | 40% | 29 | 2 | 20 | 13 | 13 | 12bps | 18bps | 105bps | 1.75 Sec |
 | Dreadnought | 4k-5k | 55% | 40% | 35 | 2 | 25 | 17 | 17 | 11bps | 17bps | 100bps | 2 Sec |
 
-## Auxiliary Ship
+## Auxiliary Ships
 
 | Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
@@ -28,3 +28,16 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 | Frigate | 2.3k-3.1k | 35% | 40% | 19 | 2 | 10 | 15 | 10 | 14bps | 20bps |115bps | 1.25 Sec |
 | Galleon | 3.1k-4k | 40% | 40% | 24 | 2 | 13 | 20 | 13 | 13bps | 19bps | 110bps | 1.5 Sec |
 | Man-O-War | 4k-5k | 45% | 40% | 35 | 2 | 17 | 25 | 17 | 12bps | 18bps | 105bps | 1.75 Sec |
+
+## Utility Ships
+
+| Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+| Shuttle | 25-200 | 15% | 40% | 0 | 3 | 0 | 1 | 1 | 11bps | 16bps | 95bps | .5 Sec | 
+| Cog | 201-500 | 20% | 40% | 2 | 4 | 2 | 2 | 3 | 12bps | 17bps | 100bps | .75 Sec |  
+| Barge | 501-1k | 25% | 40% | 4 | 8 | 3 | 3 | 5 | 13bps | 18bps | 105bps | 1 Sec | 
+| Tanker | 1k-1.6k | 30% | 40% | 7 | 10 | 5 | 5 | 8 | 14bps | 19bps | 110bps | 1.25 Sec |  
+| Collier | 1.6k-2.3k | 35% | 40% | 11 | 14 | 7 | 7 | 11 | 13bps | 19bps |110bps | 1.5 Sec |
+| Transport | 2.3k-3.1k | 40% | 40% | 15 | 16 | 10 | 10 | 15 | 12bps | 18bps | 105bps | 1.75 Sec |
+| Frieghter | 3.1k-4k | 45% | 40% | 19 | 18 | 13 | 13 | 20 | 11bps | 17bps | 100bps | 2 Sec |
+| Hulk | 4k-5k | 55% | 50% | 25 | 20 | 17 | 17 | 25 | 10bps | 16bps | 95bps | 2.25 Sec |
