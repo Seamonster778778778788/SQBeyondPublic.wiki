@@ -58,5 +58,5 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 | :--------:| :------: |
 | Diamonds | Low |
 | Iron | Low |
-| COal | Normal |
+| Coal | Normal |
 
