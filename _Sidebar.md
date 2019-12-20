@@ -39,11 +39,31 @@
 * [About Moons](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Moons)
 
 * Yavan
+   * Beskytt 
+   * Radawii 
+   * Yavar
 * Usan
+   * Cetallion
+   * Izifo
+   * Mardos
 * Regalis 
+   * Jurion
+   * Hylon
+   * Erilion
 * Quillaire
+   * Sabaka
+   * Avaquo 
+   * Arenstad
 * Ashlan
+   * Quillion
+      * Cueneva
+   * Canora
+   * Feldost
 * Narayan
+   * Xira
+   * Kattadi 
+   * Tyder
+      * Rallov 
 
 * [Rogue Planets ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rogue-Planets)
 
