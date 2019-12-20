@@ -43,10 +43,10 @@
    * [Radawii](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#radawii)
    * [Yavar](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#yavar)
 * [Usan](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Usan)
-   * Cetallion
-   * Izifo
-   * Mardos
-* Regalis 
+   * [Cetallion](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Usan#cetallion)
+   * [Izifo](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Usan#izifo)
+   * [Mardos](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Usan#mardos)
+* [Regalis](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Regalis)
    * Jurion
    * Hylon
    * Erilion
