@@ -10,6 +10,11 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 
 **Trees:** Jungle, Oak
 
+| Crop | Growth Rate |
+| :---: | :---: |
+| Coco Beans | 3/4 |
+| Kelp | 3/5 |
+
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
 | Coal | Low |
@@ -24,6 +29,10 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 **Hostile Mobs:** Zombies
 
 **Trees:** None
+
+| Crop | Growth Rate |
+| :---: | :---: |
+| NONE | NONE |
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
@@ -41,6 +50,11 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 
 **Trees:** Birch, Oak
 
+| Crop | Growth Rate |
+| :---: | :---: |
+| Wheat | 3/4 |
+| Carrots | 3/5 |
+
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
 | Redstone | Normal |
@@ -54,6 +68,10 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 **Hostile Mobs:** Creepers
 
 **Trees:** Dark Oak, Spruce
+
+| Crop | Growth Rate |
+| :---: | :---: |
+| Potatoes | Normal |
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
