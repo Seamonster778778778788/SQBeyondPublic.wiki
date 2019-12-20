@@ -47,10 +47,10 @@
    * [Izifo](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Usan#izifo)
    * [Mardos](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Usan#mardos)
 * [Regalis](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Regalis)
-   * Jurion
-   * Hylon
-   * Erilion
-* Quillaire
+   * [Jurion](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Regalis#jurion)
+   * [Hylon](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Regalis#hylon)
+   * [Erilon](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Regalis#erilon)
+* [Quillaire ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Quillaire)
    * Sabaka
    * Avaquo 
    * Arenstad
