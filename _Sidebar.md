@@ -82,7 +82,7 @@
 ## Technology
 
 * SQTech
-* Replicators
+* [Replicators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Replicators)
 * Blueprints 
 * The Forge
 * Blasters
