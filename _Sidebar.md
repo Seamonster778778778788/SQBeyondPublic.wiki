@@ -42,7 +42,7 @@
    *  [Beskytt](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#beskytt)
    * [Radawii](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#radawii)
    * [Yavar](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#yavar)
-* Usan
+* [Usan](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Usan)
    * Cetallion
    * Izifo
    * Mardos
