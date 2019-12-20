@@ -21,5 +21,23 @@ Protection levels are a custom feature that provides certain protections to a to
 
 **Level 1:** Your town drops to this level if it missed paying the most recent upkeep. PvP and explosions are turned on, and you generate no Diplomatic Power.
 
+## Town Ranks
+
+Just like players, towns can rank up. Towns do this by completing Town contracts, or whenever a player completes a contract, their town earns some reputation also. 
+
+| Rank | Rep | Reward |
+| :---:| :---: | :---: | 
+| 1 | 0 | Town HQ (Town claim) |
+| 2 | 100,000 | Outpost 1 |
+| 3 | 250,000 | Capital Ship 1 |
+| 4 | 500,000 | Outpost 2 |
+| 5 | 1,000,000 | Capital Ship 2 |
+| 6 | 2,500,000 | +25% Contract Rewards |
+| 7 | 5,000,000 | Outpost 3 |
+| 8 | 10,000,000 | Capital Ship 3 |
+| 9 | 25,000,000 |  Outpost 4 |
+| 10 | 50,000,000 | Flag Ship |
+
+
 
 
