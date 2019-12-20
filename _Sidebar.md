@@ -16,8 +16,8 @@
 
 ## Towns and Settlements
 
-* Towny
-* Nations
+* [Towny](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Towny)
+* [Nations](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Nations)
 * [Rangers](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rangers)
 
 ***
