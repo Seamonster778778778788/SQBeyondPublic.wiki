@@ -1,0 +1,1 @@
+Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mardos.
