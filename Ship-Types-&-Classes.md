@@ -16,3 +16,15 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 | Destroyer | 2.3k-3.1k | 45% | 40% | 23 | 2 | 15 | 10 | 10 | 13bps | 19bps | 110bps | 1.5 Sec |
 | Battleship | 3.1k-4k | 50% | 40% | 29 | 2 | 20 | 13 | 13 | 12bps | 18bps | 105bps | 1.75 Sec |
 | Dreadnought | 4k-5k | 55% | 40% | 35 | 2 | 25 | 17 | 17 | 11bps | 17bps | 100bps | 2 Sec |
+
+## Auxiliary Ship
+
+| Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+| Cutter | 201-500 | 15% | 40% | 3 | 2 | 2 | 3 | 2 | 14bps | 19bps | 110bps | .25 Sec | 
+| Clipper | 501-1k | 20% | 40% | 5 | 2 | 3 | 5 | 3 | 15bps | 20bps | 115bps | .5 Sec |  
+| Ketch | 1k-1.6k | 25% | 40% | 9 | 2 | 5 | 8 | 5 | 16bps | 21 bps | 120bps | .75 Sec | 
+| Blockaderunner | 1.6k-2.3k | 30% | 40% | 14 | 2 | 7 | 11 | 7 | 15bps | 21bps | 120bps | 1 Sec |  
+| Frigate | 2.3k-3.1k | 35% | 40% | 19 | 2 | 10 | 15 | 10 | 14bps | 20bps |115bps | 1.25 Sec |
+| Galleon | 3.1k-4k | 40% | 40% | 24 | 2 | 13 | 20 | 13 | 13bps | 19bps | 110bps | 1.5 Sec |
+| Man-O-War | 4k-5k | 45% | 40% | 35 | 2 | 17 | 25 | 17 | 12bps | 18bps | 105bps | 1.75 Sec |
