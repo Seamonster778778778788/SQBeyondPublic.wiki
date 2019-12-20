@@ -10,6 +10,10 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 
 **Trees:** None
 
+|Crop | Growth Rate |
+| :---: | :---: | 
+| Chorus fruit | Normal |
+
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
 | Emeralds | Very Low |
@@ -25,6 +29,11 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 
 **Trees:** Oak, Giant Mushrooms
 
+| Crop | Growth Rate |
+| :---: | :---: | 
+| Pumpkins | 3/4 |
+| Mushrooms | 1/4 | 
+
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
 | Redstone | Normal |
@@ -38,6 +47,11 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 **Hostile Mobs:** Skeletons
 
 **Trees:** Spruce
+
+| Crop | Growth Rate |
+|:---: | :---: |
+| Carrots | 3/4 |
+| Berry Bushes | 3/5 |
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
