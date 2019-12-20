@@ -25,7 +25,7 @@
 ## Ships
 
 * [Ship Types & Classes](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Types-&-Classes)
-* Block HP
+* Ship Blocks & HP
 * Ship Modules
 * [Ship Protection](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Protection)
 
