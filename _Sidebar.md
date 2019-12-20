@@ -55,6 +55,7 @@
 * [Contracts](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Contracts)
 * [Stations](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Stations)
 * [Corporations ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Corporations)
+* [Player Shops](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Player-Shops)
 
 ***
 
