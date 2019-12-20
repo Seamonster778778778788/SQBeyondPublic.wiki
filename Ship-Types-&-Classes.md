@@ -6,13 +6,13 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 
 ## Combat Ships
 
-| Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed |
-| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
-| Starfighter | 25-200 | 20% | 40% | 2 | 2 | 1 | 1 | 0 | unknown | unknown | unknown |
-| Gunship | 201-500 | 25% | 40% | 4 | 2 | 3 | 2 | 2 | unknown | unknown | unknown | 
-| Escort | 501-1k | 30% | 40% | 6 | 2 | 5 | 3 | 3 | unknown | unknown | unknown |
-| Corvette | 1k-1.6k | 35% | 40% | 11 | 2 | 8 | 5 | 5 | unknown | unknown | unknown | 
-| Cruiser | 1.6k-2.3k | 40% | 40% | 17 | 2 | 11 | 7 | 7 | unknown | unknown | unknown |
-| Destroyer | 2.3k-3.1k | 45% | 40% | 23 | 2 | 15 | 10 | 10 | unknown | unknown | unknown |
-| Battleship | 3.1k-4k | 50% | 40% | 29 | 2 | 20 | 13 | 13 | unknown | unknown | unknown |
-| Dreadnought | 4k-5k | 55% | 40% | 35 | 2 | 25 | 17 | 17 | unknown | unknown | unknown |
+| Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | | :-------: |
+| Starfighter | 25-200 | 20% | 40% | 2 | 2 | 1 | 1 | 0 | 12bps | 17bps | 100bps | .25 Sec | 
+| Gunship | 201-500 | 25% | 40% | 4 | 2 | 3 | 2 | 2 | 13bps | 18bps | 105bps | .5 Sec |  
+| Escort | 501-1k | 30% | 40% | 6 | 2 | 5 | 3 | 3 | 14bps | 19bps | 110bps | .75 Sec | 
+| Corvette | 1k-1.6k | 35% | 40% | 11 | 2 | 8 | 5 | 5 | 15bps | 20bps | 115bps | 1 Sec |  
+| Cruiser | 1.6k-2.3k | 40% | 40% | 17 | 2 | 11 | 7 | 7 | 14bps | 20bps |115bps | 1.25 Sec |
+| Destroyer | 2.3k-3.1k | 45% | 40% | 23 | 2 | 15 | 10 | 10 | 13bps | 19bps | 110bps | 1.5 Sec |
+| Battleship | 3.1k-4k | 50% | 40% | 29 | 2 | 20 | 13 | 13 | 12bps | 18bps | 105bps | 1.75 Sec |
+| Dreadnought | 4k-5k | 55% | 40% | 35 | 2 | 25 | 17 | 17 | 11bps | 17bps | 100bps | 2 Sec |
