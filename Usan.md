@@ -10,6 +10,10 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 
 **Trees:** Giant Mushrooms
 
+| Crop | Growth Rate |
+| :---: | :---: |
+| Mushrooms | Normal |
+
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
 | Iron | Low |
@@ -23,6 +27,11 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 **Hostile mobs:** Witches, Endermites
 
 **Trees:** Dark Oak, Mushroom, Wool, Oak, Birch
+
+| Crop | Growth Rate |
+| :---: | :---: |
+| Netherwart | 1/2 |
+| Mushrooms | 1/6 |
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
@@ -39,6 +48,10 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 **Hostile Mobs:** Strays, Magma Cubes
 
 **Trees:** None
+
+| Crop | Growth Rate | 
+| :---: | :---: |
+| NONE | NONE |
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
