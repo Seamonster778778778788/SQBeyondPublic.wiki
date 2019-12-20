@@ -1,4 +1,4 @@
-Only certain blocks can fly on ships, and these blocks can be divided into 2 categories. Regular blocks, and armor blocks. Regular blocks have a low amount of HP, normally being destroyed in 1 to 2 hits. Armor blocks however, have a high amount of HP, and take quite a few hits to be destroyed. However, ships can only have a limited amount of armor blocks, and the wool to armor block ratio tends to be low. 
+Only certain blocks can fly on ships, and these blocks can be divided into 2 categories. Regular blocks, and armor blocks. Regular blocks have a low amount of HP, normally being destroyed in 1 to 2 hits, having 30 HP. Armor blocks however, have a high amount of HP with 200 Hp and 35 armor points, and take quite a few hits to be destroyed. However, ships can only have a limited amount of armor blocks, and the wool to armor block ratio tends to be low. 
 
 ## Armor Blocks
 _Some armor blocks may not be allowed on ships, but still count as armor for base defenses._
