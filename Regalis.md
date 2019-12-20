@@ -8,7 +8,7 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 
 **Hostile Mobs:** Cave Spiders 
 
-**Trees:** Acacia, Oak**
+**Trees:** Acacia, Oak
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
