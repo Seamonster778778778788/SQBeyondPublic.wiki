@@ -51,10 +51,10 @@
 
 ## Economics
 
-* SQMarkets
-* Contracts
-* Stations
-* Corporations
+* [SQMarkets](https://github.com/GingerWalnut/SQBeyondPublic/wiki/SQMarkets)
+* [Contracts](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Contracts)
+* [Stations](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Stations)
+* [Corporations ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Corporations)
 
 ***
 
