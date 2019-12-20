@@ -7,7 +7,7 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 ## Combat Ships
 
 | Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
-| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | | :-------: |
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
 | Starfighter | 25-200 | 20% | 40% | 2 | 2 | 1 | 1 | 0 | 12bps | 17bps | 100bps | .25 Sec | 
 | Gunship | 201-500 | 25% | 40% | 4 | 2 | 3 | 2 | 2 | 13bps | 18bps | 105bps | .5 Sec |  
 | Escort | 501-1k | 30% | 40% | 6 | 2 | 5 | 3 | 3 | 14bps | 19bps | 110bps | .75 Sec | 
