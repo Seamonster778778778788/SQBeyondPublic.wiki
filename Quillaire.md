@@ -20,7 +20,7 @@ Quillaire is labeled as the "Vacation System" and as of right now has 3 planets.
 
 **Passive Mobs:** Dolphins, Turtles
 
-** Hostile Mobs:** Guardians, Zombies
+**Hostile Mobs:** Guardians, Zombies
 
 **Trees:** Birch
 
