@@ -38,7 +38,7 @@
 * [About Planets](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Planets)
 * [About Moons](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Moons)
 
-* Yavan
+* [Yavan](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan)
    * Beskytt 
    * Radawii 
    * Yavar
