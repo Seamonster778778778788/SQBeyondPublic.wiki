@@ -30,7 +30,8 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 
 **Trees:** Acacia, Oak, Flower (wool) Trees
 
-| Crop | Growth Rate | 
+| Crop | Growth Rate |
+| :---: | :---: | 
 |NONE | NONE |
 
 |Ores      | Spawn Rate  |
@@ -48,6 +49,7 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 **Trees:** Acacia, Oak
 
 | Crop | Growth Rate |
+| :---: | :---: |
 | Wheat | 3/4 |
 | Sugar Cane | 3/5 |
 
