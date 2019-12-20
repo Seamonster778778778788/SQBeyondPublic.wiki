@@ -2,7 +2,7 @@ Ship types are divided into 3 sections. Utility, combat, and auxiliary. These 3 
 
 Ships are made by placing and detecting a ship sign. You do this by placing a sign somewhere on your ship, and on the top line, typing the exact name of the class of ship you want. Once done, right click the sign to detect it. From there on out, once the sign is properly detected, you can right click it to open the ship's GUI. 
 
-Ships must be unlocked by ranking up in corporations, or buying the permits. To learn more about ranking up in corporations, click [here](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Corporations)
+Ships must be unlocked by ranking up in corporations, or buying the permits. To learn more about ranking up in corporations, click [here](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Corporations).
 
 ## Combat Ships
 
