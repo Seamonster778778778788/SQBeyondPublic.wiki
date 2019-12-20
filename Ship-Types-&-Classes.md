@@ -1,1 +1,3 @@
-Filler
+Ship types are divided into 3 sections. Utility, combat, and auxiliary. These 3 types give you more module slots for their module types. So for instance, the smallest utility ship will give more utility modules than the smallest ships in all the other ship categories. Utility modules tend to be for things like building or mining, combat modules are for combat, and auxiliary modules are for things like pirating, or bing quick and sneaky. Read more about modules here (<—— if that doesn’t link anywhere, tell Jarkyc to implement it). 
+
+Ship classes will go here when I have access to a pc. If they are not here, tell Jarkyc to implement them. 
