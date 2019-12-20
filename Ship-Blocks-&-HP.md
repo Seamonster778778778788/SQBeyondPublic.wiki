@@ -33,7 +33,7 @@ _Some armor blocks may not be allowed on ships, but still count as armor for bas
 ## Blacklisted Blocks
 Since the list of ship blocks is so long, a list of blocks NOT allowed to fly on ships will be listed instead of flyable blocks. 
 
-- VOID_AIR
+   - VOID_AIR
    - CAVE_AIR
    - AIR
    - WATER
