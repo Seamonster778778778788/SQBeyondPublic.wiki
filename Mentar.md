@@ -1,4 +1,4 @@
-Quillaire is labeled as the "Vacation System" and as of right now has 3 planets. The planets are Sabaka, Avaquo, and Arenstad.
+Mentar is labeled as the "Vacation System" and as of right now has 3 planets. The planets are Sabaka, Avaquo, and Arenstad.
 
 ## Sabaka 
 
