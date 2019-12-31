@@ -28,6 +28,7 @@ Gentlemen's Rule: Try not to kill or harass rangers too much. This is not an off
 17. Do not attempt to circumvent any ban.
 18. You can use Schematica or similar tools as long as it is on the default settings or slower and it is within your own town. 
 19. Do not steal from ships parked at stations or spawn. Make sure to protect yourself with private doors to prevent stealing at stations.
+20. While betraying and leaving a town is fine, and taking some stuff is also okay, don't go out of your way to take everything that isn't yours and destroy what you cannot take. Basically, don't try to ruin the experience of the other players in the town.
 
 **All rules are subject to their intention and not their specific wording. We reserve the right to interpret and add to (or change) these rules at any time. "Rule Lawyering" is generally a bad idea. If you are unsure if something is against the rules, ask a staff member or just don't do it.**
 
