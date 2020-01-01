@@ -10,7 +10,7 @@
 * How to fly
 * [Twitter](https://twitter.com/SpaceBeaverSTU)
 * [YouTube](https://www.youtube.com/channel/UCGxApWyShU25G9L_qjGTI6A)
-*[Voting](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Voting)
+* [Voting](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Voting)
 
 ***
 
