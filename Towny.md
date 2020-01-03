@@ -23,9 +23,9 @@ Protection levels are a custom feature that provides certain protections to a to
 
 ## Town Ranks
 
-Just like players, towns can rank up. Towns do this by completing Town contracts, or whenever a player completes a contract, their town earns some reputation also. 
+Just like players, towns can rank up. This is done using money in the town bank. Do "/town rankup" to rank up your town.
 
-| Rank | Rep | Reward |
+| Rank | Credits | Reward |
 | :---:| :---: | :---: | 
 | 1 | 0 | Town HQ (Town claim) |
 | 2 | 100,000 | Outpost 1 |
