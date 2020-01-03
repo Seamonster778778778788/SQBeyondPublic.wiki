@@ -77,6 +77,7 @@
 * [Stations](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Stations)
 * [Corporations ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Corporations)
 * [Player Shops](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Player-Shops)
+* [The Forge](https://github.com/GingerWalnut/SQBeyondPublic/wiki/The-Forge)
 
 ***
 
@@ -85,7 +86,6 @@
 * SQTech
 * [Replicators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Replicators)
 * Blueprints 
-* The Forge
 * [Blasters](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blasters)
 * Cryopods
 * [Slipgates](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Slipgates)
