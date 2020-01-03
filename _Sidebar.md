@@ -83,7 +83,7 @@
 
 ## Technology
 
-* SQTech
+* [SQTech](https://github.com/GingerWalnut/SQBeyondPublic/wiki/SQTech)
 * [Replicators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Replicators)
 * [Blueprints](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blueprints)
 * [Blasters](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blasters)
