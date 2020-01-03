@@ -19,8 +19,8 @@ Auxiliary modules are used for things like being speedy and/or sneaky, and tend 
 * [Cloaking Devices](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Cloaking-Devices)
 * [Blink Drives](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blink-Drives)
 * [Improbability Drive](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Improbability-Drive)
-* Shield Generators
-* Slipdrive
+* [Shield Generators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Shield-Generators)
+* [Slipdrives](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Slipdrives)
 
 ## Combat Modules
 
