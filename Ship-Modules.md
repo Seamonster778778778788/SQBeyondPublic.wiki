@@ -15,7 +15,7 @@ Utility modules are used for things that are more passive, like mining, placing 
 Auxiliary modules are used for things like being speedy and/or sneaky, and tend to be used more on ships for pirating. The auxiliary modules are:
 
 * [Speed Booster](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Speed-Booster)
-* Tractor Beams
+* [Tractor Beams](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Tractor-Beams)
 * Cloaking Devices
 * Blink Drives
 * Improbability Drives
