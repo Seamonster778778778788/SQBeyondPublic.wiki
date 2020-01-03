@@ -86,7 +86,7 @@
 * [Replicators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Replicators)
 * Blueprints 
 * The Forge
-* Blasters
+* [Blasters](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blasters)
 * Cryopods
 * [Slipgates](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Slipgates)
 
