@@ -97,7 +97,7 @@
 
 * Wormholes
 * [Storms](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Storms)
-* Gas Clouds
+* [Gas Clouds](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Gas-Clouds)
 * Nano-minefields
 * Energy Fields
 * Abandoned Stations & Ships
