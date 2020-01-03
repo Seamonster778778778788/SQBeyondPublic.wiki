@@ -16,7 +16,7 @@ Auxiliary modules are used for things like being speedy and/or sneaky, and tend 
 
 * [Speed Booster](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Speed-Booster)
 * [Tractor Beams](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Tractor-Beams)
-* Cloaking Devices
+* [Cloaking Devices](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Cloaking-Devices)
 * Blink Drives
 * Improbability Drives
 * Shield Generators
