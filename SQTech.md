@@ -94,3 +94,6 @@ Now that you're hopefully familiar with how machines work, these are all of the 
 If you don't want to build a machine from scratch, here are some common designs we made earlier. Feel free to use these and add to this list if you have any more common machines!
 
 ![1x1 Vertical Miner](http://starquest.spacebeaverstudios.com:81/mediawiki/images/b/b6/1x1Miner.png)
+
+![1x2 Horizontal Miner](http://starquest.spacebeaverstudios.com:81/mediawiki/images/5/53/1x2Miner.png)
+
