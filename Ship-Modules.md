@@ -6,7 +6,7 @@ Utility modules are used for things that are more passive, like mining, placing 
 
 * [Cargobays](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Cargobays)
 * [Constructors](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Constructors)
-* Harvesters
+* [Harvesters](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Harvesters)
 * Planters
 * Radars
 
