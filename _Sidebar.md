@@ -100,7 +100,7 @@
 * [Storms](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Storms)
 * [Gas Clouds](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Gas-Clouds)
 * [Nano Minefields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Nano-Minefields)
-* Energy Fields
+* [Energy Fields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Energy-Fields)
 * Abandoned Stations & Ships
 
 
