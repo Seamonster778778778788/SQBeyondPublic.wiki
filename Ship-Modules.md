@@ -43,3 +43,12 @@ There is only one type of cannon, and they also are used for fighting and dealin
 As of right now there is only one untyped module, and that is the Jammer.
 
 * [Jammers](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Jammers)
+
+## Other
+
+These things aren't necessarily modules, but they can still be used on ships (except for elevators, which don't _have_ to be on ships, but can be.
+
+* Docking Tubes
+* Beam Transports
+* Elevators
+* Boarding Ramp
