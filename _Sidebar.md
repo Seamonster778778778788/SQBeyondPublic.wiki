@@ -102,6 +102,7 @@
 * [Nano Minefields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Nano-Minefields)
 * [Energy Fields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Energy-Fields)
 * [Abandoned Ships & Stations](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Abandoned-Ships-&-Stations)
+* [Asteroid Fields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Asteroid-Fields)
 
 
 ***
