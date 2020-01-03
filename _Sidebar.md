@@ -96,8 +96,7 @@
 ## Anomalies
 
 * Wormholes
-* [Dust Storms](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Dust-Storms)
-* Static Storms
+* [Storms](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Storms)
 * Gas Clouds
 * Nano-minefields
 * Energy Fields
