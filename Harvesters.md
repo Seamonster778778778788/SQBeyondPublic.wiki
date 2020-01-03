@@ -13,4 +13,4 @@ Materials Needed:
 
 ![Horizontal Configuration](http://starquest.spacebeaverstudios.com:81/mediawiki/images/c/cf/Harvester_side.png)
 
-![Vertical Configuration](http://starquest.spacebeaverstudios.com:81/mediawiki/index.php/File:Harvester_vertical_front.png)
+![Vertical Configuration](http://starquest.spacebeaverstudios.com:81/mediawiki/images/f/fb/Harvester_vertical_front.png)
