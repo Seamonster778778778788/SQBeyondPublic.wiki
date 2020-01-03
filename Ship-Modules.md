@@ -4,7 +4,7 @@ Modules are machines that go onto ships and preform certain tasks. Modules are d
 
 Utility modules are used for things that are more passive, like mining, placing blocks, cargo, or farming. The utility modules are:
 
-* Cargobays
+* [Cargobays](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Cargobays)
 * Constructors
 * Harvesters
 * Planters
