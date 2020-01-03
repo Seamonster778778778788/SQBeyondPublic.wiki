@@ -37,3 +37,9 @@ Combat modules are used for fighting and dealing damage. The combat modules are:
 There is only one type of cannon, and they also are used for fighting and dealing damage. The only reason they have a separate module type is because each ship has a certain amount of cannon slots as-well as a certain amount of combat slots, so cannons don't count towards combat slots.
 
 * Cannons
+
+## Untyped
+
+As of right now there is only one untyped module, and that is the Jammer.
+
+* [Jammers](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Jammers)
