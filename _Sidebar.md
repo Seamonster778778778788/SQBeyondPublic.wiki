@@ -96,7 +96,7 @@
 ## Anomalies
 
 * [About Anomalies](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Anomalies)
-* Wormholes
+* [Wormholes](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Wormholes)
 * [Storms](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Storms)
 * [Gas Clouds](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Gas-Clouds)
 * [Nano Minefields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Nano-Minefields)
