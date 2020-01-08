@@ -10,3 +10,5 @@ Medium Range: 1000 - 5000
 Long Range: 5000 - 10000
 
 Unstable: 0 - ???
+
+![An unstable wormhole](https://imgur.com/VaPu1du)
