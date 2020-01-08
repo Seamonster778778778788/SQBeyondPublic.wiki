@@ -11,4 +11,4 @@ Long Range: 5000 - 10000
 
 Unstable: 0 - ???
 
-![An unstable wormhole](https://imgur.com/VaPu1du)
+![](https://ibb.co/my13n6G)
