@@ -8,6 +8,7 @@
 * [Store](https://whirlwindgames.enjin.com/store)
 * [Rules](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rules)
 * How to fly
+*[Unlocking New Ships](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Unlocking-New-Ships)
 * [Twitter](https://twitter.com/SpaceBeaverSTU)
 * [YouTube](https://www.youtube.com/channel/UCGxApWyShU25G9L_qjGTI6A)
 * [Voting](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Voting)
