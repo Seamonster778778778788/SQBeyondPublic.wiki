@@ -11,4 +11,4 @@ Long Range: 5000 - 10000
 
 Unstable: 0 - ???
 
-![](https://ibb.co/my13n6G)
+<a href="https://ibb.co/my13n6G"><img src="https://i.ibb.co/bvqk4zP/2020-01-08-02-26-30.png" alt="2020-01-08-02-26-30" border="0"></a>
