@@ -75,6 +75,14 @@ Now that you're hopefully familiar with how machines work, these are all of the 
   - Breaks a block in the direction it was activated from, with silk touch.
   - Outputs into an inventory opposite the direction it broke from.
 
+**Lapis Block:**
+
+  - Breaks only fully grown crops
+
+**Emerald Block:**
+
+  - Triggers block ticks in a 2 block cube radius around it every time the emerald block is triggered.
+
 **Sticky Piston:** 
 
   - When activated, will swap places with the block it is facing.
