@@ -77,7 +77,7 @@ Now that you're hopefully familiar with how machines work, these are all of the 
 
 **Lapis Block:**
 
-  - Breaks only fully grown crops
+  - Breaks only fully grown crops.
 
 **Emerald Block:**
 
