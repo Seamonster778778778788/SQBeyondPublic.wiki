@@ -24,7 +24,7 @@ Gentlemen's Rule: Try not to kill or harass rangers too much. This is not an off
 13. Do not attempt to bypass the AFK auto kick.
 14. Do not use exploits. If you have to ask if something is allowed, it probably is not.
 15. Do not advertise other servers and do not advertise us on other servers.
-16. Do not use alternate accounts to gain an unreasonable advantage that you would not be able to obtain without an alternate account
+16. Do not use alternate accounts to gain an unreasonable advantage that you would not be able to obtain without an alternate account. Do not have accounts in the same town/nation.
 17. Do not attempt to circumvent any ban.
 18. You can use Schematica or similar tools as long as it is on the default settings or slower and it is within your own town. 
 19. Do not steal from ships parked at stations or spawn. Make sure to protect yourself with private doors to prevent stealing at stations.
