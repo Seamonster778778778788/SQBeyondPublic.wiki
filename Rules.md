@@ -16,10 +16,12 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 2. Do not share private information of other players. (No Doxxing)
 3. Do not advertise other servers and do not advertise us on other servers
 4. Do not use excessive cursing.
-5. No slurs. (A derogatory term, showing negative connotation of someone or something. No sexist, racist, homophobic or other derogatory terms are allowed) If you have to ask if a word is a slur, don't say it.
-6. No bullying or harassing other players.
-7. Do not argue with staff over a ban or kick in chat, please take it to a higher up staff member or to private messages.
-8. If you have a problem with any of the rules, refer to an admin or other higher staff with your question.
+5. No sexual innuendos or too explicit talk in chat. If a staff member tells you chill, chill.
+6. No slurs. (A derogatory term, showing negative connotation of someone or something. No sexist, racist, homophobic or other derogatory terms are allowed) If you have to ask if a word is a slur, don't say it.
+7. No bullying or harassing other players.
+8. Do not argue with staff over a ban or kick in chat, please take it to a higher up staff member or to private messages.
+9. If you have a problem with any of the rules, refer to an admin or other higher staff with your question.
+10. Do not troll.
 	
 	
 ## Game rules
