@@ -44,6 +44,8 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 2. Do not argue with staff if they tell you not to do something. Arguing with staff escalates the situation, instead, talk to an admin or higher rank on discord about the situation.
 3. Please do not bring drama from other platforms, including politics. SQ-Related politics are okay.
 
+Rules are subject to change by staff members to meet certain edge cases where the rule might be easily edged around. If you have any concerns with this please speak to an admin.
+
 ***
 
 ## Discord Rules
