@@ -50,7 +50,7 @@ The Golden Rule: Use Common Sense. If you think you shouldn't be doing something
 1. Keep chat friendly
 2. No all-caps messages.
 3. No spamming.
-4. No excessive cursing or slurs.
+4. No excessive cursing. No slurs allowed.
 5. No bullying or harassing.
 6. No ban debates in public chats. Do not debate whether or not a player should have been banned. Discussion about why they were banned is allowed.
 7. No advertising of other Minecraft servers or discord servers unless specifically given permission.
