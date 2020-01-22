@@ -29,12 +29,12 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 3. Do not drive over other players with your ships so they are not able to escape.
 4. All logouts are accompanied by a logout-dummy that spawns after 1 minute. (This is to allow safety to players who got disconnected) This dummy lasts for 2 minutes.
 5. Use lockette signs as intended. Do not use them to make an invincible wall or likewise.
-6. Do not attack players in zones that are designated by staff to be safe. (Such as spawn or stations) This includes using a jammer at stations.
+6. Do not attack or steal from players in zones that are designated by staff to be safe. (Such as spawn or stations) This includes using a jammer at stations. 
 7. Do not try to steal items or ships inside a towny claim with ships or other methods. This includes ships that are half in - half out of claims. Take only what is unclaimed.
 8. You attack another player at your own risk. If you get stuck in their claim, it is your fault and staff cannot help you get out. Do not exploit to get out, either.
 9. Do not attempt to bypass the AFK auto kick.
 10. Do not use alternate accounts on StarQuest. If you have a family member or friend on the same internet, you might be asked to prove it is not an alt. 
-11. Do not excessively grief the area around a claim simply to be annoying.
+11. Do not harass players in game. This includes going out of your way to ruin someones day, such as targeting them every time they leave planets, or griefing their base to be annoying.
 	
 ## General Rules
 
