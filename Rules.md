@@ -1,7 +1,7 @@
 # The Golden Rule: Use Common Sense. If you think you shouldn't be doing something, don't do it. If you have any questions about the rules please ask a member of staff.
 
 
-***
+
 
 ## Rules
 
