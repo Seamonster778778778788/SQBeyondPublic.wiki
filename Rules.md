@@ -26,7 +26,7 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 	
 ## Game rules
 
-1. Do not hack or use other similar methods to gain an advantage over others.
+1. Do not hack or use other similar methods to gain an advantage over others. This includes client mods such as minimaps.
 2. Do not use claiming, unclaiming or toggling of pvp to gain an immediate short-term combat advantage. (Such as claiming during combat to trap someone outside the claim)
 3. Do not drive over other players with your ships so they are not able to escape.
 4. All logouts are accompanied by a logout-dummy that spawns after 1 minute. (This is to allow safety to players who got disconnected) This dummy lasts for 2 minutes.
