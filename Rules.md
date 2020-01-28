@@ -36,7 +36,7 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 8. You attack another player at your own risk. If you get stuck in their claim, it is your fault and staff cannot help you get out. Do not exploit to get out, either.
 9. Do not attempt to bypass the AFK auto kick.
 10. Do not use alternate accounts on StarQuest. If you have a family member or friend on the same internet, you might be asked to prove it is not an alt. 
-11. Do not harass players in game. This includes going out of your way to ruin someones day, such as targeting them every time they leave planets, or griefing their base to be annoying.
+11. Do not harass players in game. This includes going out of your way to ruin someones day, such as camping and targeting them every time they leave planets, or griefing their base to be annoying.
 	
 ## General Rules
 
