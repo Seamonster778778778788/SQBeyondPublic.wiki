@@ -46,6 +46,8 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 
 Rules are subject to change by staff members to meet certain edge cases where the rule might be easily edged around. If you have any concerns with this please speak to an admin.
 
+Rules are able to be changed and added, in order to meet cases where someone is clearly in the wrong but is 'rule lawyering' by saying it is not in the rules so it is allowed. Use common sense.
+
 ***
 
 ## Discord Rules
