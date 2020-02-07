@@ -15,7 +15,7 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 1. Do not spam.
 2. Do not share private information of other players. (No Doxxing)
 3. Do not advertise other servers and do not advertise us on other servers
-4. Do not use excessive cursing.
+4. Do not use excessive cursing or use cursing to insult anyone on server or to degrade someone else.
 5. No sexual innuendos or too explicit talk in chat. If a staff member tells you chill, chill.
 6. No slurs or hate speech. (Slur: A derogatory term, showing negative connotation of someone or something. No sexist, racist, homophobic or other derogatory terms are allowed) If you have to ask if a word is a slur, don't say it.
 7. No bullying or harassing other players.
