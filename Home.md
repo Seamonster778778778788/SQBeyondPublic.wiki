@@ -2,3 +2,7 @@ Welcome to the StarQuest Beyond wiki! Here you can find info about mechanics of 
 
 Getting Started: the basics (WIP)    
 [Unlocking New Ships](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Unlocking-New-Ships)
+
+
+
+starquest.spacebeaverstudios.com
