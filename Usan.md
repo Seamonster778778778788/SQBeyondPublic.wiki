@@ -1,6 +1,6 @@
 Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mardos.
 
-## Cetallion
+## Nefizar
 
 **Type:** Mushroom Land
 
