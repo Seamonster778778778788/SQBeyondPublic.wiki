@@ -85,7 +85,7 @@
 ## Technology
 
 * [SQTech](https://github.com/GingerWalnut/SQBeyondPublic/wiki/SQTech)
-* [SQPowerTools] (https://github.com/GingerWalnut/SQBeyondPublic/wiki/Power-Tools)
+* [SQPowerTools](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Power-Tools)
 * [Replicators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Replicators)
 * [Blueprints](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blueprints)
 * [Blasters](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blasters)
