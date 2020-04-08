@@ -20,6 +20,8 @@ So, when you detect a new machine, it will first try to detect four blocks in a 
 
 If you type [move] underneath [engine] then your machine will move in the direction opposite to the front of machine. This is useful e.g. for digging machines, which need to move forward in order to dig tunnels.
 
+Placed signs with [left], [right], or [flip] will rotate a moving machine when it runs into it.
+
 Once your machine is detected, you can right-click its sign to turn it on or off. Powering a machine requires coal or charcoal; you must have coal or charcoal in at least one furnace on your machine for it to work.
 
 Your machine's run speed, additionally, depends on the number of furnaces on your machine that are powered. The more furnaces you have on your machine, the faster it will go; the more non-furnace blocks you add, the slower it will go. If a furnace does not have any fuel, it will not contribute to the speed of the machine, so your machine will slow down if furnaces run out of fuel. There is an upper limit on how fast your machine can run, so if you put too many furnaces on you'll end up wasting fuel. A good rule of thumb is one furnace per four non-furnace blocks, to stay at max speed.
