@@ -17,8 +17,8 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
-| Coal | Low |
-| Redstone | Low |
+| Coal |
+| Iron |
 
 ### Cueneva 
 
@@ -34,11 +34,11 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 | :---: | :---: |
 | NONE | NONE |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Iron | Normal |
-| Redstone | Normal |
-| Diamond | Low      |
+|Ores      |
+| :--------:|
+| Iron |
+| Redstone |
+| Diamond |
 
 ## Canora 
 
@@ -55,9 +55,9 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 | Wheat | 3/4 |
 | Carrots | 3/5 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Redstone | Normal |
+|Ores      |
+| :--------:|
+| Redstone |
 
 ## Feldost
 
@@ -73,6 +73,7 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 | :---: | :---: |
 | Potatoes | Normal |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Coal | Low      |
+|Ores      |
+| :--------:|
+| Coal |
+| Redstone |
