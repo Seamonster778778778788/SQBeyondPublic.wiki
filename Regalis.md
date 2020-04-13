@@ -14,11 +14,10 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 | :---: | :---: | 
 | Melons | Normal |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Gold | Low |
-| Coal | Normal |
-|Diamond | Very Low |
+|Ores      |
+| :--------:|
+| Gold |
+| Coal |
 
 ## Hylon
 
@@ -34,9 +33,10 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 | :---: | :---: | 
 |NONE | NONE |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Coal | Normal |
+|Ores      |
+| :--------:|
+| Coal |
+| Iron |
 
 ## Erilon 
 
@@ -53,9 +53,9 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 | Wheat | 3/4 |
 | Sugar Cane | 3/5 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Coal | Low |
-| Redstone | Low      |
+|Ores      |
+| :--------:|
+| Gold |
+
 
 
