@@ -14,9 +14,9 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 | :---: | :---: |
 | Mushrooms | Normal |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Iron | Low |
+|Ores      |
+| :--------: |
+| None |
 
 ## Izifo
 
@@ -33,11 +33,9 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 | Netherwart | 1/2 |
 | Mushrooms | 1/6 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Gold | Low |
-| Coal | Normal |
-| Diamond | Very Low |
+|Ores      |
+| :--------:|
+| Gold |
 
 ## Mardos
 
