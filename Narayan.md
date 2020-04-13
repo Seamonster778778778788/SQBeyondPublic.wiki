@@ -14,9 +14,9 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 | :---: | :---: | 
 | Nether Wart | 3/4 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Quartz | Normal |
+|Ores      |
+| :--------:|
+| Quartz |
 
 ## Kattadi
 
@@ -33,10 +33,11 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 | Cactus | 3/4 |
 | Sugar Cane |3/5 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Iron | Normal |
-| Emeralds| Low |
+|Ores      |
+| :--------:|
+| Iron |
+| Emerald |
+| Gold |
 
 ## Tyder
 
@@ -52,10 +53,11 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 | :---: | :---: |
 | Beetroots | Normal |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Gold | Very Low |
-| Coal | Low      |
+|Ores      |
+| :--------:|
+| Gold |
+| Coal |
+| Redstone |
 
 ### Rallov
 
@@ -71,9 +73,9 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 | :---: | :---: |
 | NONE | NONE |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Diamonds | Low |
-| Iron | Low |
-| Coal | Normal |
+|Ores      |
+| :--------:|
+| Diamonds |
+| Iron |
+| Coal |
 
