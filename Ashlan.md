@@ -15,10 +15,11 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 | Coco Beans | 3/4 |
 | Kelp | 3/5 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
+|Ores      |
+| :--------:|
 | Coal |
 | Iron |
+| Lapis |
 
 ### Cueneva 
 
