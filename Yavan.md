@@ -33,9 +33,10 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 | Pumpkins | 3/4 |
 | Mushrooms | 1/4 | 
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Redstone | Normal |
+|Ores      |
+| :--------:|
+| Iron |
+| Gold |
 
 ## Yavar
 
@@ -52,7 +53,7 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 | Carrots | 3/4 |
 | Berry Bushes | 3/5 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Iron | Very Low |
-| Coal | Low      |
+|Ores      | 
+| :--------:|
+| Redstone |
+| Coal |
