@@ -14,8 +14,8 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 | :---: | :---: | 
 | Chorus fruit | Normal |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
+|Ores      |
+| :--------:| 
 | Iron |
 
 ## Radawii
