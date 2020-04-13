@@ -16,8 +16,7 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 
 |Ores      | Spawn Rate  |
 | :--------:| :------: |
-| Emeralds | Very Low |
-| Redstone | Low      |
+| Iron |
 
 ## Radawii
 
