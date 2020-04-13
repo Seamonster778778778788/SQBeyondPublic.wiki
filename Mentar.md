@@ -14,9 +14,9 @@ Mentar is labeled as the "Vacation System" and as of right now has 3 planets. Th
 | :---: | :---: |
 | Bamboo | Normal |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Redstone | Normal    |
+|Ores      |
+| :--------:|
+| Emerald |
 
 ## Avaquo
 
@@ -32,10 +32,9 @@ Mentar is labeled as the "Vacation System" and as of right now has 3 planets. Th
 | :---: | :---: | 
 | Kelp | 1/2 |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Diamonds | Very Low |
-| Iron | Normal |
+|Ores      |
+| :--------:|
+| Diamonds |
 
 ## Arenstad
 
@@ -51,9 +50,9 @@ Mentar is labeled as the "Vacation System" and as of right now has 3 planets. Th
 | :---: | :---: |
 | Berry Bushes | Normal |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Emeralds | Very Low |
-| Coal | Low      |
+|Ores      |
+| :--------:|
+| Iron |
+
 
 
