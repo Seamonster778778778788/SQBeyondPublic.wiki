@@ -51,7 +51,6 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 | :---: | :---: |
 | NONE | NONE |
 
-|Ores      | Spawn Rate  |
-| :--------:| :------: |
-| Iron | Normal |
-| Quartz | Normal |
+|Ores      |
+| :--------:|
+| Diamond |
