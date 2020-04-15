@@ -16,7 +16,7 @@ Anti-Personnel Turret
 
 The turret is built like this:
 
-![](https://i.imgur.com/f0sAmAb.png)
+![](https://i.imgur.com/GKQhBu1.png)
 
 
 
@@ -26,4 +26,4 @@ Support Turret: This turret throws potions provided in the dropper in the base
 
 The turret is built like this:
 
-![](https://i.imgur.com/GKQhBu1.png)
+![](https://i.imgur.com/f0sAmAb.png)
