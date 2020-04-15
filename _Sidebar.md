@@ -91,6 +91,7 @@
 * [Blasters](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Blasters)
 * [Cryopods](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Cryopods)
 * [Slipgates](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Slipgates)
+* [Elevators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Elevator)
 
 
 ***
