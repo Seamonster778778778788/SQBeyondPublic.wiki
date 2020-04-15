@@ -46,9 +46,9 @@ As of right now there is only one untyped module, and that is the Jammer.
 
 ## Other
 
-These things aren't necessarily modules, but they can still be used on ships (except for elevators, which don't _have_ to be on ships, but can be.
+These things aren't necessarily modules, but they can still be used on ships (except for elevators, which don't _have_ to be on ships, but can be).
 
-* Docking Tubes
-* Beam Transports
-* Elevators
-* Boarding Ramp
+* [Docking Tubes](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Docking-Tube)
+* [Beam Transporters](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Beam-Transporter)
+* [Elevators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Elevator)
+* [Boarding Ramps](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Boarding-Ramp)
