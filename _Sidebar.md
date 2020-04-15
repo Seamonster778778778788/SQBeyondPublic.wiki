@@ -92,6 +92,7 @@
 * [Cryopods](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Cryopods)
 * [Slipgates](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Slipgates)
 * [Elevators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Elevator)
+* [Turrets](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Turrets)
 
 
 ***
