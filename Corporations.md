@@ -106,7 +106,7 @@ Corporations are pre-made groups that focus on different objects and tasks for m
 
 **Module Reward 2:** -50% Constructor Cooldown
 
-**Module Reward 3:*8 Silktouch Harvester
+**Module Reward 3:** Silktouch Harvester
 
 **Ship Type:** Utility
 
