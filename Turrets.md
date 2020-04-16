@@ -1,29 +1,18 @@
-Turrets can be mounted in bases or on ships, there are three types of turrets.
-
-Anti-Ship Turret
-
-[turret]
-
-The turret is built like this:
+Turrets can be mounted in bases or on ships. All basic turrets use one combat module slot. All turrets other than Support Turrets are built with this configuration, made up of one glass, one sponge, one sign, and one wool block:
 
 ![](https://i.imgur.com/X4ge16a.png)
 
+Support Turrets have the wool block replaced by a dropper.
 
+There are 3 types of basic turrets:
+|Name|Sign Text|Usage|
+|:-:|:-:|------|
+|Anti-Ship Turret|[turret]|Fires ghast charges which damage ships.|
+|Anti-Personnel Turret|[apturret]|Fires arrows which damage players.|
+|Support Turret|[sturret]|Fires splash potions from the dropper at the bottom.|
 
-Anti-Personnel Turret
+### Linked Turrets
+Linked turrets fire in unison while any of them are being controlled by a player. They can only be used on ships, and take up 3 combat module slots each. They are built the same as basic turrets, and each one must have a different sign text. Here are the sign texts for linked turrets:
 
-[apturret]
-
-The turret is built like this:
-
-![](https://i.imgur.com/GKQhBu1.png)
-
-
-
-Support Turret: This turret throws potions provided in the dropper in the base
-
-[sturret]
-
-The turret is built like this:
-
-![](https://i.imgur.com/f0sAmAb.png)
+|[linkedturreta]|[linkedturretb]|[linkedturretc]|[linkedturretd]|[linkedturrete]|
+|-|-|-|-|-|
