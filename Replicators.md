@@ -3,3 +3,5 @@ Replicators are giant structures used to scan and print ships without copying bl
 Once your replicator is activated, you will be prompted with a menu, which is pretty straightforward. In this menu, you have the option to choose the side (left or right) you are replicating. You also have the choice to replicate from materials, which will be placed in the chest below the sign, or replicate from credits, which can be rather costly. Whatever you choose, click the corresponding option and your ship should print. If your ship does not complete replication with the given materials or credits, do NOT add any brick blocks to any sides or axis', as it will affect the printing. Replication is also instant, so once you're done, you're ready to fly! Be warned though, module signs may need to be retyped, as replication does not copy text from signs printed on the original ship.
 
 ![](https://i.imgur.com/9WAWbY1.jpg)
+
+![](https://i.imgur.com/FzLlpkz.jpg)
