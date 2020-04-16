@@ -26,7 +26,7 @@ Auxiliary modules are used for things like being speedy and/or sneaky, and tend 
 
 Combat modules are used for fighting and dealing damage. The combat modules are: 
 
-* Turrets
+* [Turrets](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Turrets)
 * Bombchutes
 * Torpedoes
 * Flak Launcher
