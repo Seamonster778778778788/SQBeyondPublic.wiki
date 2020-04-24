@@ -41,3 +41,19 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 | Transport | 2.3k-3.1k | 40% | 40% | 15 | 16 | 10 | 10 | 15 | 12bps | 18bps | 105bps | 1.75 Sec |
 | Frieghter | 3.1k-4k | 45% | 40% | 19 | 18 | 13 | 13 | 20 | 11bps | 17bps | 100bps | 2 Sec |
 | Hulk | 4k-5k | 55% | 50% | 25 | 20 | 17 | 17 | 25 | 10bps | 16bps | 95bps | 2.25 Sec |
+
+## Ground Ships
+
+| Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+| Drone | 10-100 | 10% | 40% | 0 | 5 | 0 | 0 | 5 | 10bps | 10bps | N/A | 0 Sec | 
+| Hauler | 25-500 | 30% | 40% | 7 | 15 | 5 | 5 | 10 | 30bps | 40bps | N/A | 1 Sec |  
+| Speeder | 25-500 | 25% | 40% | 9 | 2 | 5 | 8 | 5 | 44bps | 44bps | N/A | .5 Sec | 
+| Tank | 25-500 | 65% | 30% | 11 | 5 | 8 | 5 | 5 | 32bps | 42bps | N/A | .75 Sec |  
+
+## Capital Ships
+
+| Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
+| :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+| Capital Ship | 5k-25k | 65% | 30% | 50 | 25 | 30 | 30 | 30 | 4bps | 38bps | 140bps | 2.5 Sec | 
+| Flagship | 10k-100k | 75% | 20% | 75 | 35 | 40 | 40 | 40 | 2bps | 36bps | 130bps | 5 Sec |  
