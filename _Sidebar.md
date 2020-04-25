@@ -113,7 +113,7 @@
 
 ## Other
 
-* Galactic Council
+* [Galactic Council](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Galactic-Council)
 
 ***
 
