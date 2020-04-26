@@ -12,7 +12,7 @@ There are 3 types of basic turrets:
 |Support Turret|[sturret]|Fires splash potions from the dropper at the bottom.|
 
 ### Linked Turrets
-Linked turrets fire in unison while any of them are being controlled by a player. They can only be used on ships, and take up 3 combat module slots each. They are built the same as basic turrets, and each one must have a different sign text. Here are the sign texts for linked turrets:
+Linked turrets fire in unison while any of them are being controlled by a player. They can only be used on ships, and take up 3 combat module slots each. They are built the same as basic turrets, but they fire in unison. Firing from one turret also fires from all other turrets with the same name. There are five different names for linked turrets:
 
 |[linkedturreta]|[linkedturretb]|[linkedturretc]|[linkedturretd]|[linkedturrete]|
 |-|-|-|-|-|
