@@ -16,6 +16,7 @@ Each week, players in leadership positions of towns may spend their accumulated 
 The Galactic Council has a storage of credits that can is used to pay for certain policies. It is payed into by other policies. It is important to keep the bank full so that policies can be funded. Upkeep payed by towns and nations also go towards the council bank.
 
 ### Policies
+Policies may be proposed at any time, and they will be available to be voted on the following week. Each policy requires a certain amount of diplomatic power to propose, and has varying effects. During the one-week voting period, towns may spend their diplomatic power to either vote for or against the policy. Policies require a majority of either 1/2 or 2/3 to pass.
 |Name|Effect|Duration|Power Cost|Pass Requirement|
 |:-|:-|:-:|:-:|:-:|
 |Repeal Policy|Repeals an active policy.|N/A|Cost of repealed policy|Majority of repealed policy|
@@ -28,9 +29,10 @@ The Galactic Council has a storage of credits that can is used to pay for certai
 |Wanted Bounty|Whenever someone removes an infraction from a player, they gain an extra 0%-500% reward payed from the Council bank.|Until repealed or replaced|1000|1/2 majority|
 
 ### Positions
+Towns may propose electing themselves to positions within the Council using the Elect Policy. Voting on these positions is done like all other policies.
 |Name|Effect|Seats|Term Limit|Power Multiplier|
 |:-|:-|:-:|:-:|:-:|
-|Galactic President|Every member of their town gains 1 month of premium.|1|1|+.5x|
+|Galactic President|1 month of premium for all town members.|1|1|+.5x|
 |Grand Martial|+25% ship weapon bonus to all town members.|1|0?|+0x|
 |Senator|None|5|0?|+.25x|
 |Treasurer|2x voting power on policies regarding how Council bank money is spent (but not gained).|1|0?|+0x|
