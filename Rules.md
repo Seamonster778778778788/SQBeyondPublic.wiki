@@ -39,6 +39,8 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 11. Do not harass players in game. This includes going out of your way to ruin someones day, such as camping and targeting them every time they leave planets, or griefing their base to be annoying.
 12. Do not repeatedly claim insurance to 'dupe' items.
 13. Do not 'inside' a town (joining to steal items, or destroy portions of the town) or stage a 'coup.' If a group wants to defect, do not cause drama that the staff needs to handle for you, and try to handle it as well as you can. Staff may split the items if needed. Take only your items and your fair share (what you've contributed to town public resources)
+14. Do not misuse private signs. Do not put ship signs on privated objects.
+
 	
 ## General Rules
 
