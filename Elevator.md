@@ -1,10 +1,12 @@
-To make an elevator, you need a base block of iron. You can make your elevator 2x1, 2x2, or larger even but you need iron blocks for the base. You need glass blocks for the 'base' of other floors. 
+Making elevators is simple! all you need are a few note blocks, you place them on the ground on each floor you want to elevate too, make sure they're easily accessible to stand on and no block obstructs the travel in between the blocks. 
+Examples:
 
+![](https://i.imgur.com/ObO1AMB.png)
+![](https://i.imgur.com/mWsdFOJ.png)
 
-![](https://i.imgur.com/Gx3qFjE.png)
+The maximum distance in between the note blocks is 50 blocks, so keep this in mind!
 
-This is the base floor of the elevator, and on the second line you can name your floor but you can also leave it blank. After doing this, click the sign to activate the elevator.
+To use the elevators you simply jump on the note block to go up a floor, or shift on a note block to go down a floor.
 
-![](https://i.imgur.com/JL2Geu2.png)
-
-This is the second floor of the elevator. Notice how there is glass instead of an iron block, like the first floor.
+![](https://i.imgur.com/59wEhH6.png)
+![](https://i.imgur.com/B0dBr14.png)
