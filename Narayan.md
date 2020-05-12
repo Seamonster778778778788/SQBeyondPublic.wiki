@@ -63,9 +63,9 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Type:** Frozen Coral
 
-**Passive Mobs:** None
+**Passive Mobs:** Salmon
 
-**Hostile Mobs: Stray
+**Hostile Mobs:** Stray
 
 **Trees:** None
 
