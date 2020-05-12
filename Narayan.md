@@ -6,7 +6,7 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Passive Mobs:** None
 
-**Hostile Mobs:** Blaze, Zombie Pigmen
+**Hostile Mobs:** Blaze, Ghasts
 
 **Trees:** Glowstone (Spruce base, glowstone leaves)
 
