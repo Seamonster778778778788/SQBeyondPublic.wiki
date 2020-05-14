@@ -45,4 +45,11 @@ The Forge Master sells every enchanted book that is in the game. However, like s
 
 ## Enchanted Items
 
-Along with enchanted books, they Forge master sells tools that are often impossible to get in game due to enchantment combination or enchantment level, such as Fire Aspect 5 swords, or a mending and infinity bow. However, these tools often have draw backs like curse of binding or curse of vanishing. These items do not require materials to be purchased like the books, but they do require a large amount of credits. 
+Along with enchanted books, they Forge master sells tools that are impossible to get normally due to enchantment combination or enchantment level. However, most of these tools have curses on them. Each one costs 50,000 credits and no items. The stock of enchanted items varies between visits of the Forge.
+
+|Name|Item|Enchantments|
+|-|-|-|
+|Speedy Boi|Golden Pickaxe|Efficiency X, Unbreaking X|
+|Flames of Justice|Diamond Sword|Fire Aspect X, Curse of Vanishing|
+|Unending Fury|Bow|Infinity, Mending|
+|Unfortunatley Fortunate|Diamond Pickaxe|Fortune IV, Curse of Vanishing, Curse of Binding|
