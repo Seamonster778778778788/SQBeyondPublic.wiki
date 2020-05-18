@@ -37,6 +37,7 @@ The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to 
 9. Do not attempt to bypass the AFK auto kick.
 10. Do not use alternate accounts on StarQuest. If you have a family member or friend on the same internet, you might be asked to prove it is not an alt. 
 11. Do not harass players in game. This includes going out of your way to ruin someones day, such as camping and targeting them every time they leave planets, or griefing their base to be annoying.
+   11a. Harassment can be determined by staff depending on the situation. Sitting by someones base for long amounts    of time, even if you are logged out for those periods, or even attacking players significantly on a lower tech/gear level than you. General way to keep safe: Pick on people your own size.
 12. Do not repeatedly claim insurance to 'dupe' items.
 13. Do not 'inside' a town (joining to steal items, or destroy portions of the town) or stage a 'coup.' If a group wants to defect, do not cause drama that the staff needs to handle for you, and try to handle it as well as you can. Staff may split the items if needed. Take only your items and your fair share (what you've contributed to town public resources)
 14. Do not misuse private signs. Do not put ship signs on privated objects.
