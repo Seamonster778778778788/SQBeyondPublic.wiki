@@ -10,4 +10,4 @@ Gentleman's Rule: Try not to kill or harass rangers too much. This is not an off
 
 The Golden Rule II: If you encounter a bug in SQ it is your duty as a player to help fix it! The only way this can happen is if you report it. GitHub is the best way to report bugs. 
  
-An up to date list of the rules can be found [here.](https://docs.google.com/document/d/1wC3VlrCYJaegITW3ct8ipa6_J5XlxbdGDYlq-kCEFMU/edit?usp=sharing)
+# An up to date and full list of the rules can be found [here.](https://docs.google.com/document/d/1wC3VlrCYJaegITW3ct8ipa6_J5XlxbdGDYlq-kCEFMU/edit?usp=sharing)
