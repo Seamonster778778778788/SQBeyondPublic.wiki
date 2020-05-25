@@ -94,25 +94,11 @@
 * [Elevators](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Elevator)
 * [Turrets](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Turrets)
 
-
-***
-
-## Anomalies
-
-* [About Anomalies](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Anomalies)
-* [Wormholes](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Wormholes)
-* [Storms](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Storms)
-* [Gas Clouds](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Gas-Clouds)
-* [Nano Minefields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Nano-Minefields)
-* [Energy Fields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Energy-Fields)
-* [Abandoned Ships & Stations](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Abandoned-Ships-&-Stations)
-* [Asteroid Fields](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Asteroid-Fields)
-
-
 ***
 
 ## Other
 
+* [Anomalies](https://github.com/Pairjax/SQBeyondPublic/wiki/Anomalies)
 * [Galactic Council](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Galactic-Council)
 
 ***
