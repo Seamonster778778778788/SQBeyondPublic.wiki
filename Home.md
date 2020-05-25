@@ -1,8 +1,15 @@
-Welcome to the StarQuest Beyond wiki! Here you can find info about mechanics of the server and how stuff works, as well as info about stuff like planet resources and asteroid resources. If you don’t find the info you are looking for, please reread the wiki and make sure you didn’t miss anything. If you still didn’t find what you are looking for, don’t hesitate to join our discord [here](https://discordapp.com/invite/0tUluUyNrchydOIb) and ask!
+### Server IP: starquest.spacebeaverstudios.com
 
-Getting Started: the basics (WIP)    
-[Unlocking New Ships](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Unlocking-New-Ships)
+Welcome to the Starquest Beyond Wiki! Here you can find information on everything you need to know. If you don't find what you're looking for, don't be afraid to ask in in-game chat or on our discord!
 
+#### Useful Links
+* [Discord](https://discord.com/invite/0tUluUyNrchydOIb)
+* [Dynmap](http://www.spacebeaverstudios.com:8123/) (Used to help navigate in space)
+* [Resource Packs](http://www.spacebeaverstudios.com/resources)
+* [Store](https://whirlwindgames.enjin.com/store)
+* [Voting](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Voting)
 
-
-starquest.spacebeaverstudios.com
+#### Social Media
+* [Website](http://www.spacebeaverstudios.com)
+* [Twitter](https://twitter.com/SpaceBeaverSTU)
+* [Youtube](https://www.youtube.com/channel/UCGxApWyShU25G9L_qjGTI6A)
