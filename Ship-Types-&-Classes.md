@@ -42,7 +42,7 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 | Frieghter | 3.1k-4k | 45% | 40% | 19 | 18 | 13 | 13 | 20 | 11bps | 17bps | 100bps | 2 Sec |
 | Hulk | 4k-5k | 55% | 50% | 25 | 20 | 17 | 17 | 25 | 10bps | 16bps | 95bps | 2.25 Sec |
 
-## Ground Ships
+## Planetary Ships
 
 | Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
