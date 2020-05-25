@@ -1,4 +1,4 @@
-Blasters are ranged handheld weapons that fire laser shots. Blasters are crafted using custom crafting recipes and can be enchanted with the same enchantments bows can. In addition, they have durability and need blaster packs (arrows) to reload. To fire a blaster, you simply right click while holding it. The Rifle and the Sniper can both be zoomed in by left clicking. Unlike bows, which need an arrow for every shot, blasters can fire multiple shots using one blaster pack (arrow).
+Blasters are ranged handheld weapons that fire laser shots. Blasters are crafted using custom crafting recipes. To fire a blaster, you simply right click while holding it. The Rifle and the Sniper can both be zoomed in by left clicking. Blasters can hold different amounts of ammo in their clips. When a blaster's clip runs out, it uses one arrow to refill.
 
 ## Rifles 
 
