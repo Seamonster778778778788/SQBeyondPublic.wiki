@@ -16,3 +16,5 @@ Linked turrets fire in unison while any of them are being controlled by a player
 
 |[linkedturreta]|[linkedturretb]|[linkedturretc]|[linkedturretd]|[linkedturrete]|
 |-|-|-|-|-|
+
+The reason why you can have multiple sets of turrets is so that you can have them in different sight lines, for instance one set on the back of your ship and one set on the front. The reason for this is that if you have linked turrets on all sides of your ship, firing will make some of them hit your own ship. Be careful when placing linked turrets!
