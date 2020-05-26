@@ -1,20 +1,11 @@
 ## StarQuest Basics
 
 * [Home](https://github.com/GingerWalnut/SQBeyondPublic/wiki)
-* [Dynmap](http://www.spacebeaverstudios.com:8123)
-* [Website](www.spacebeaverstudios.com)
-* [Discord](https://discordapp.com/invite/0tUluUyNrchydOIb)
-* [Resource Packs](http://www.spacebeaverstudios.com/resources)
-* [Store](https://whirlwindgames.enjin.com/store)
-* [Rules](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rules)
+* [Rules](https://docs.google.com/document/d/1wC3VlrCYJaegITW3ct8ipa6_J5XlxbdGDYlq-kCEFMU/edit)
 * How to fly
 * [Unlocking New Ships](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Unlocking-New-Ships)
-* [Twitter](https://twitter.com/SpaceBeaverSTU)
-* [YouTube](https://www.youtube.com/channel/UCGxApWyShU25G9L_qjGTI6A)
-* [Voting](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Voting)
 
 ***
-
 
 ## Towns and Settlements
 
@@ -30,7 +21,6 @@
 * [Ship Blocks & HP](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Blocks-&-HP)
 * [Ship Modules](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Modules)
 * [Ship Protection](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Protection)
-
 
 ***
 
@@ -102,7 +92,3 @@
 * [Galactic Council](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Galactic-Council)
 
 ***
-
-
-
-
