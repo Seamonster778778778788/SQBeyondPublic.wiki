@@ -10,13 +10,11 @@ Mentar is labeled as the "Vacation System" and as of right now has 3 planets. Th
 
 **Trees:** Jungle, Oak
 
+**Ores:** Emerald
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Bamboo | Normal |
-
-|Ores      |
-| :--------:|
-| Emerald |
 
 ## Avaquo
 
@@ -28,13 +26,11 @@ Mentar is labeled as the "Vacation System" and as of right now has 3 planets. Th
 
 **Trees:** Birch
 
+**Ores:** Diamond
+
 | Crop | Growth Rate |
 | :---: | :---: | 
 | Kelp | 1/2 |
-
-|Ores      |
-| :--------:|
-| Diamonds |
 
 ## Arenstad
 
@@ -46,13 +42,8 @@ Mentar is labeled as the "Vacation System" and as of right now has 3 planets. Th
 
 **Trees:** Spruce
 
+**Ores:** Iron
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Berry Bushes | Normal |
-
-|Ores      |
-| :--------:|
-| Iron |
-
-
-
