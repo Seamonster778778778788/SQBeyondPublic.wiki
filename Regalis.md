@@ -10,14 +10,11 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 
 **Trees:** Acacia, Oak
 
+**Ores:** Gold, Coal
+
 | Crop | Growth Rate |
 | :---: | :---: | 
 | Melons | Normal |
-
-|Ores      |
-| :--------:|
-| Gold |
-| Coal |
 
 ## Hylon
 
@@ -29,14 +26,11 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 
 **Trees:** Acacia, Oak, Flower (wool) Trees
 
+**Ores:** Coal, Iron
+
 | Crop | Growth Rate |
 | :---: | :---: | 
 |NONE | NONE |
-
-|Ores      |
-| :--------:|
-| Coal |
-| Iron |
 
 ## Erilon 
 
@@ -48,14 +42,9 @@ Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Eri
 
 **Trees:** Acacia, Oak
 
+**Ores:** Gold
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Wheat | 3/4 |
 | Sugar Cane | 3/5 |
-
-|Ores      |
-| :--------:|
-| Gold |
-
-
-
