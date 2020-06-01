@@ -10,13 +10,11 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Trees:** Glowstone (Spruce base, glowstone leaves)
 
+**Ores:** Quartz
+
 | Crop | Growth Rate | 
 | :---: | :---: | 
 | Nether Wart | 3/4 |
-
-|Ores      |
-| :--------:|
-| Quartz |
 
 ## Kattadi
 
@@ -28,16 +26,12 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Trees:** Oak
 
+**Ores:** Iron, Emerald, Gold
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Cactus | 3/4 |
 | Sugar Cane |3/5 |
-
-|Ores      |
-| :--------:|
-| Iron |
-| Emerald |
-| Gold |
 
 ## Tyder
 
@@ -49,15 +43,11 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Trees:** Spruce, Oak
 
+**Ores:** Gold, Coal, Redstone
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Beetroots | Normal |
-
-|Ores      |
-| :--------:|
-| Gold |
-| Coal |
-| Redstone |
 
 ### Rallov
 
@@ -69,13 +59,8 @@ Narayan is labeled as the "Burning System" and has 3 planets, and 1 moon. The pl
 
 **Trees:** None
 
+**Ores:** Diamonds, Iron, Coal
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | NONE | NONE |
-
-|Ores      |
-| :--------:|
-| Diamonds |
-| Iron |
-| Coal |
-
