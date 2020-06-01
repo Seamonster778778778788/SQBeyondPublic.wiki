@@ -10,13 +10,11 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 
 **Trees:** Giant Mushrooms
 
+**Ores:** None
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Mushrooms | Normal |
-
-|Ores      |
-| :--------: |
-| None |
 
 ## Izifo
 
@@ -28,14 +26,12 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 
 **Trees:** Dark Oak, Mushroom, Wool, Oak, Birch
 
+**Ores:** Gold
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Netherwart | 1/2 |
 | Mushrooms | 1/6 |
-
-|Ores      |
-| :--------:|
-| Gold |
 
 ## Mardos
 
@@ -47,10 +43,8 @@ Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mar
 
 **Trees:** None
 
+**Ores:** Diamond
+
 | Crop | Growth Rate | 
 | :---: | :---: |
 | NONE | NONE |
-
-|Ores      |
-| :--------:|
-| Diamond |
