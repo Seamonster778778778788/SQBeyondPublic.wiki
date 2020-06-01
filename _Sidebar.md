@@ -26,9 +26,7 @@
 
 ## Systems and Planets
 
-* [About Systems ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Systems)
-* [About Planets](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Planets)
-* [About Moons](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Moons)
+* [Organization of Space](https://github.com/Pairjax/SQBeyondPublic/wiki/Organization-of-Space)
 
 * [Yavan](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan)
    *  [Beskytt](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Yavan#beskytt)
