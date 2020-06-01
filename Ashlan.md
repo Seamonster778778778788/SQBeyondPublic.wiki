@@ -10,16 +10,12 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 
 **Trees:** Jungle, Oak
 
+**Ores:** Coal, Iron, Lapis
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Coco Beans | 3/4 |
 | Kelp | 3/5 |
-
-|Ores      |
-| :--------:|
-| Coal |
-| Iron |
-| Lapis |
 
 ### Cueneva 
 
@@ -31,15 +27,11 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 
 **Trees:** None
 
+**Ores:** Iron, Redstone, Diamond
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | NONE | NONE |
-
-|Ores      |
-| :--------:|
-| Iron |
-| Redstone |
-| Diamond |
 
 ## Canora 
 
@@ -51,14 +43,12 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 
 **Trees:** Birch, Oak
 
+**Ores:** Redstone
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Wheat | 3/4 |
 | Carrots | 3/5 |
-
-|Ores      |
-| :--------:|
-| Redstone |
 
 ## Feldost
 
@@ -70,11 +60,8 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 
 **Trees:** Dark Oak, Spruce
 
+**Ores:** Coal, Redstone
+
 | Crop | Growth Rate |
 | :---: | :---: |
 | Potatoes | Normal |
-
-|Ores      |
-| :--------:|
-| Coal |
-| Redstone |
