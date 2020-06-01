@@ -10,13 +10,11 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 
 **Trees:** None
 
+**Ores:** Iron
+
 |Crop | Growth Rate |
 | :---: | :---: | 
 | Chorus fruit | Normal |
-
-|Ores      |
-| :--------:| 
-| Iron |
 
 ## Radawii
 
@@ -28,15 +26,12 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 
 **Trees:** Oak, Giant Mushrooms
 
+**Ores:** Iron, Gold
+
 | Crop | Growth Rate |
 | :---: | :---: | 
 | Pumpkins | 3/4 |
-| Mushrooms | 1/4 | 
-
-|Ores      |
-| :--------:|
-| Iron |
-| Gold |
+| Mushrooms | 1/4 |
 
 ## Yavar
 
@@ -48,12 +43,9 @@ Yavan is the system labeled the “Yavari homeland” and contains 3 planets as 
 
 **Trees:** Spruce
 
+**Ores:** Redstone, Coal
+
 | Crop | Growth Rate |
 |:---: | :---: |
 | Carrots | 3/4 |
 | Berry Bushes | 3/5 |
-
-|Ores      | 
-| :--------:|
-| Redstone |
-| Coal |
