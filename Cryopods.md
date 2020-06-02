@@ -1,4 +1,6 @@
-Cryopods are vitally important components of the StarQuest experience. They are your “bedspawn”. On StarQuest, the only purpose for beds is to skip the night. The way to set your spawn point is with a cryopod. The first thing you do when you land at your new home (wherever you should decide to go) is set a cryopod. If you don’t set one and you die, you’ll end up back at spawn station.
+Cryopods are vitally important components of the StarQuest experience. When you die, you respawn in your cryopod, even if it is on a ship and has moved. On StarQuest, the only purpose for beds is to skip the night. The first thing you do when you land at your new home (wherever you should decide to go) is set a cryopod. If you don’t set one and you die, you’ll end up back at spawn station.
+
+## Building a Cryopod
 
 It is a 4 block tall structure. You can acquire all the materials you need with the command /kit cryopod.
 
@@ -27,4 +29,8 @@ Finally, cover the 3 pieces of glass and the door with a frame block and put a p
 
 ![](http://starquest.spacebeaverstudios.com:81/mediawiki/images/3/3a/Cryopod_Layer_4.png)
 
-If you have multiple cryopods, you can set a cryopod to your current spawnpoint by right clicking on the sign.
+If you have multiple cryopods, you can set a cryopod to your current spawnpoint by right clicking on the sign and selecting the "set spawn" option.
+
+## Holodeck
+
+When you right click on the sign inside of your cryopod and selecting the "holodeck" option, you can teleport to your holodeck. Every players has a 200x200 block holodeck plot, in which they can build ships in creative and test them out. These ships can then be printed into the real world using a [replicator](https://github.com/Pairjax/SQBeyondPublic/wiki/Replicators). To do this, pilot the ship inside of your holodeck. Then, go back to the real world and scan the ship from your recently flown ships list.
