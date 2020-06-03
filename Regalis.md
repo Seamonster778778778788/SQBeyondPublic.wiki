@@ -1,4 +1,4 @@
-Regalis is the temperate system, and as of right now, has Jurion, Hylon, and Erilon
+Regalis is known as the Temperate System. It has 3 planets: Jurion, Hylon, and Erilon.
 
 ## Jurion
 
