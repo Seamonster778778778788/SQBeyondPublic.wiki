@@ -1,4 +1,4 @@
-Yavan is the system labeled the “Yavari homeland” and contains 3 planets as of right now. It contains Beskytt, Radawii, and Yavar. 
+Yavan is known as the Yavari Homeland. It has 3 planets: Beskytt, Radawii, and Yavar. Radawii is currently not in the game due to chunk corruption issues.
 
 ## Beskytt
 
