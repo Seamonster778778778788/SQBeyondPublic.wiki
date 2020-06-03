@@ -46,14 +46,14 @@
    * [Arenstad](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Mentar#arenstad)
 * [Ashlan](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ashlan)
    * [Quillon ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ashlan#quillon)
-      * [Cueneva](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ashlan#cueneva)
+      * [Cueneva](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ashlan#cueneva-moon)
    * [Canora](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ashlan#canora)
    * [Feldost](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ashlan#feldost)
 * [Narayan](http://github.com/GingerWalnut/SQBeyondPublic/wiki/Narayan)
    * [Xira](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Narayan#xira)
    * [Kattadi](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Narayan#kattadi) 
    * [Tyder](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Narayan#tyder)
-      * [Rallov](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Narayan#rallov) 
+      * [Rallov](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Narayan#rallov-moon) 
 
 * [Rogue Planets ](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Rogue-Planets)
 
