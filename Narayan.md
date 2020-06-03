@@ -49,7 +49,7 @@ Narayan is known as the Burning System. It has 3 planets: Xira, Kattadi, and Tyd
 | :---: | :---: |
 | Beetroots | Normal |
 
-### Rallov
+### Rallov (Moon)
 
 **Type:** Frozen Coral
 
