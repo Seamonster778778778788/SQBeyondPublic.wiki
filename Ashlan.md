@@ -1,4 +1,4 @@
-Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Planets are Quillon Canora, and Feldost, and a moon called Cueneva orbits Quillon. 
+Ashlan is known as the Quiet System. It has 3 planets: Quillon, Canora, and Feldost. It also has one moon: Cueneva, which orbits Quillon.
 
 ## Quillon
 
@@ -17,7 +17,7 @@ Ashlan is labeled as the quiet system, and has 3 Planets and one moon. The Plane
 | Coco Beans | 3/4 |
 | Kelp | 3/5 |
 
-### Cueneva 
+### Cueneva (Moon)
 
 **Type:** Subterranean 
 
