@@ -1,4 +1,4 @@
-Usan is labeled as the "Corrupted System" and contains Cetallion, Izifo, and Mardos.
+Usan is known as the Corrupted System. It has 3 planets: Nefizar, Izifo, and Mardos.
 
 ## Nefizar
 
