@@ -1,7 +1,18 @@
-Replicators are giant structures used to scan and print ships without copying blocks over, one by one. In other words, replicators are 3D printers. These machines are often used for creating a fleet of identical ships, big and small. To create one, the only materials needed are brick blocks, a sign, and a single or double chest. To start, place brick blocks to cover the width of the ship you would like to replicate. Make sure the blocks are far enough way so that the bricks are not directly below the ship. Now, place the same amount of blocks used in the width on the exact opposite side. If you used 10 blocks to cover the right side, use 10 blocks on the left side. Once that is done, place blocks vertically to create the Y Axis, or the height. Then, place more brick blocks sticking out of the center point to create the length. We recommend adding one or two more blocks to all axis to make sure everything fits and replicates properly. Place your chest behind opposite to the length axis, where all axis' meet. Above that, place a sign and label it [replicator] and right click it to activate it. Your replicator should look similar to the image below (image will be added later)
+Replicators are giant structures used to scan and print ships. These machines are often used for creating fleets of identical ships.
 
-Once your replicator is activated, you will be prompted with a menu, which is pretty straightforward. In this menu, you have the option to choose the side (left or right) you are replicating. You also have the choice to replicate from materials, which will be placed in the chest below the sign, or replicate from credits, which can be rather costly. Whatever you choose, click the corresponding option and your ship should print. If your ship does not complete replication with the given materials or credits, do NOT add any brick blocks to any sides or axis', as it will affect the printing. Replication is also instant, so once you're done, you're ready to fly! Be warned though, module signs may need to be retyped, as replication does not copy text from signs printed on the original ship.
+## Building a Replicator
+1. To start, place brick blocks to cover the width of the ship you would like to replicate, or even wider if you want. Make sure the blocks are far enough way so that the bricks are not directly below the ship.
+2. Place the same amount of blocks used in the width on the exact opposite side. If you placed 10 blocks on the right side, place 10 blocks on the left side.
+3. Place blocks horizontally in the other orientation to create the length of the replicator area.
+4. Place blocks vertically to create the height of the replicator area.
+5. Place your chest behind opposite to the length axis, where all axis meet. Above that, place a sign and label it [replicator] and right click it to activate it.
 
-![](https://i.imgur.com/9WAWbY1.jpg)
+Your replicator should look similar to the one below, though it will probably be much larger:
 
 ![](https://i.imgur.com/FzLlpkz.jpg)
+
+## Using a Replicator
+
+Once your replicator is built, you can now use it to replicate ships. Right click on the sign to open the replicator menu. From there, you have the option to either replicate from one of the sides or from one of the 5 previous ships you have flown. Note that rotating a ship will make it count as separate in this list.
+
+When you replicate a ship, you have the option to either use blocks that you placed in the chest at the bottom, or use credits to directly buy the new ship. Using credits is not recommended due to the considerable expense of this option. Finally, when your ship is replicated, go through and replace all of the signs; sign text is not copied over.
