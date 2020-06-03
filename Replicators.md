@@ -5,9 +5,9 @@ Replicators are giant structures used to scan and print ships. These machines ar
 2. Place the same amount of blocks used in the width on the exact opposite side. If you placed 10 blocks on the right side, place 10 blocks on the left side.
 3. Place blocks horizontally in the other orientation to create the length of the replicator area.
 4. Place blocks vertically to create the height of the replicator area.
-5. Place your chest behind opposite to the length axis, where all axis meet. Above that, place a sign and label it [replicator] and right click it to activate it.
+5. Place your chest behind opposite to the length axis, where all axis meet. Above that, place a sign that says `[replicator]` and right click it to activate it.
 
-Your replicator should look similar to the one below, though it will probably be much larger:
+Your replicator should look similar to the one below, though it will probably be much larger.
 
 ![](https://i.imgur.com/FzLlpkz.jpg)
 
