@@ -1,10 +1,17 @@
-Stations are located in space, and there is typically one per [system](https://github.com/GingerWalnut/SQBeyondPublic/wiki/About-Systems) At stations you can find [corporation](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Corporations) contacts. At these contacts, you can do multiple things. You can buy and sell [commodity items](https://github.com/GingerWalnut/SQBeyondPublic/wiki/SQMarkets) in order to make money, you can accept [contracts](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Contracts) to receive reputation for a corporation and receive money, and you can return or cancel contracts. Stations do not move their position, and stay in one place. It is illegal to steal items from people ships if they are at a station. Stations are also protected by a world guard, so if you park at station, you don’t need to worry about your ship being stolen. 
+Stations are located in space, scattered around the map. There is the spawn station, one [corporation](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations) station in each [solar system](https://github.com/Pairjax/SQBeyondPublic/wiki/Organization-of-Space#solar-systems), and there are 2 other space stations that move around the map. At most stations, you can buy and sell commodity items, and at corporation stations you can access contracts.
 
-List of stations:
+Every station is protected by a worldguard that prevents PvP and ship stealing. It is illegal to try either of these things, or to steal items from containers in players' ships.
 
-- **Vapid Engineering:** Yavan
-- **Klon Institute of Research:** Mentar
-- **Quol Security:** Ashlan
-- **Yisheng Hydroponics:** Regalis
-- **Skydogs:** Narayan
-- **The Syndicate:** Usan
+## List of stations
+
+|Name|Location|Commodity Merchants|Unique NPCs|
+|-|-|-|-|
+|Spawn Station|Near Regalis System|No|Ship Merchant & Insurance Merchant|
+|Vapid Engineering Station|Yavan System|Yes|[Vapid Engineering](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations#vapid) Contracts|
+|Klon Institute of Research Station|Mentar System|Yes|[Klon Institute of Research](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations#klon) Contracts|
+|Quol Security Station|Ashlan System|Yes|[Quol Security](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations#quol) Contracts|
+|Yisheng Hydroponics Station|Regalis System|Yes|[Yisheng Hydroponics](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations#yisheng) Contracts|
+|Skydogs Station|Narayan System|Yes|[Skydogs](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations#skydogs) Contracts|
+|The Syndicate Station|Usan System|Yes|[The Syndicate](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations#the-syndicate) Contracts|
+|The Black Market|Mobile|Yes||
+|[The Forge](https://github.com/Pairjax/SQBeyondPublic/wiki/The-Forge)|Mobile|No|The Forge Merchant|
