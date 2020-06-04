@@ -1,0 +1,1 @@
+The Black Market is a mobile [space station](https://github.com/Pairjax/SQBeyondPublic/wiki/Stations) where you can buy and sell commodities at a better price. However, shopping at the Black Market is illegal earns a player infractions. Every restart, the Black Market teleports to a random location on the map.
