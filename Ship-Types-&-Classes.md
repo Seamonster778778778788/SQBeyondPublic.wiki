@@ -1,8 +1,8 @@
-Ship types are divided into 3 sections. Utility, combat, and auxiliary. These 3 types give you more module slots for their module types. So for instance, the smallest utility ship will give more utility modules than the smallest ships in all the other ship categories. Utility modules tend to be for things like building or mining, combat modules are for combat, and auxiliary modules are for things like pirating, or bing quick and sneaky. Read more about modules [here](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Ship-Modules).
+There are 5 types of ships: combat, auxiliary, utility, planetary, and capital. Within these ship types are a number of different sizes. Each type of ship is balanced towards a different [module](https://github.com/Pairjax/SQBeyondPublic/wiki/Ship-Modules) setup, allowing players to have a variety of focuses for their ship.
 
 Ships are made by placing and detecting a ship sign. You do this by placing a sign somewhere on your ship, and on the top line, typing the exact name of the class of ship you want. Once done, right click the sign to detect it. From there on out, once the sign is properly detected, you can right click it to open the ship's GUI. 
 
-Ships must be unlocked by ranking up in corporations, or buying the permits. To learn more about ranking up in corporations, click [here](https://github.com/GingerWalnut/SQBeyondPublic/wiki/Corporations).
+Bigger ships can be unlocked by ranking up in [corporations](https://github.com/Pairjax/SQBeyondPublic/wiki/Corporations). However, bigger capital ships can only be earned by ranking up [towns](https://github.com/Pairjax/SQBeyondPublic/wiki/Towny).
 
 ## Combat Ships
 
@@ -43,6 +43,7 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 | Hulk | 4k-5k | 55% | 50% | 25 | 20 | 17 | 17 | 25 | 10bps | 16bps | 95bps | 2.25 Sec |
 
 ## Planetary Ships
+Planetary ships can only be flown on planets, and are affected by gravity. The Drone is unlocked by default, the Hauler is unlocked like a utility ship, the Speeder is unlocked like an auxiliary ship, and the Tank is unlocked like a combat ship.
 
 | Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
@@ -52,6 +53,7 @@ Ships must be unlocked by ranking up in corporations, or buying the permits. To 
 | Tank | 25-500 | 65% | 30% | 11 | 5 | 8 | 5 | 5 | 32bps | 42bps | N/A | .75 Sec |  
 
 ## Capital Ships
+Capital ships are unlocked by [towns](https://github.com/Pairjax/SQBeyondPublic/wiki/Towny), and cannot be owned by individual players.
 
 | Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
