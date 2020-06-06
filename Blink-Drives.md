@@ -1,4 +1,4 @@
-Blink drives take you into slip space for a bit and you just sit there. You don't move when using the blink drive. This is mainly to get away from pirates or people chasing you. They are built the same way as slipdrives, but with a sign that says "[blinkdrive]" on it. Blink drives do not require fuel. Blink drives use 3 auxiliary module slots. 
+Blink drives move you into slipspace for a couple seconds. This is commonly used to dodge cannon barrages, torpedos, or other dangerous projectiles fired by your enemy. They are built the same way as slipdrives, but with a sign that says "[blinkdrive]" on it. Blink drives do not require fuel. Blink drives use 3 auxiliary module slots. 
 
 Materials:
 
