@@ -1,4 +1,4 @@
-Yavan is known as the Yavari Homeland. It has 3 planets: Beskytt, Radawii, and Yavar. Radawii is currently not in the game due to chunk corruption issues.
+Yavan is known as the Yavari Homeland. It has 2 planets: Beskytt and Yavar.
 
 ## Beskytt
 
@@ -15,23 +15,6 @@ Yavan is known as the Yavari Homeland. It has 3 planets: Beskytt, Radawii, and Y
 |Crop | Growth Rate |
 | :---: | :---: | 
 | Chorus fruit | Normal |
-
-## Radawii
-
-**Type:** Swamp
-
-**Passive Mobs:** Chickens
-
-**Hostile Mobs:** Witch, Slimes
-
-**Trees:** Oak, Giant Mushrooms
-
-**Ores:** Iron, Gold
-
-| Crop | Growth Rate |
-| :---: | :---: | 
-| Pumpkins | 3/4 |
-| Mushrooms | 1/4 |
 
 ## Yavar
 
