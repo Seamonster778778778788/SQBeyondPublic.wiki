@@ -23,8 +23,7 @@
 * [Organization of Space](https://github.com/Pairjax/SQBeyondPublic/wiki/Organization-of-Space)
 
 * [Yavan](https://github.com/Pairjax/SQBeyondPublic/wiki/Yavan)
-   *  [Beskytt](https://github.com/Pairjax/SQBeyondPublic/wiki/Yavan#beskytt)
-   * [Radawii](https://github.com/Pairjax/SQBeyondPublic/wiki/Yavan#radawii)
+   * [Beskytt](https://github.com/Pairjax/SQBeyondPublic/wiki/Yavan#beskytt)
    * [Yavar](https://github.com/Pairjax/SQBeyondPublic/wiki/Yavan#yavar)
 * [Usan](https://github.com/Pairjax/SQBeyondPublic/wiki/Usan)
    * [Nefizar](https://github.com/Pairjax/SQBeyondPublic/wiki/Usan#nefizar)
