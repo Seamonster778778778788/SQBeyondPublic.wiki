@@ -1,4 +1,4 @@
-Narayan is known as the Burning System. It has 3 planets: Xira, Kattadi, and Tyder. It also has one moon: Rallov, which orbits Tyder.
+Narayan is known as the Burning System. It has 3 planets: Xira, Kattadi, and Tyder. It also has one moon: Rallov, which orbits Tyder. Kattadi is currently not in the game due to chunk corruption issues.
 
 ## Xira
 
