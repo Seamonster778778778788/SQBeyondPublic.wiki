@@ -57,5 +57,5 @@ Capital ships are unlocked by [towns](https://github.com/Pairjax/SQBeyondPublic/
 
 | Ship Name | Min-Max Blocks | Armor Percentage | Hull Percentage | Cannons | Droppers | Combat Modules | Auxiliary Modules | Utility Modules | Shift Speed | Autopilot Speed | Slipspace Speed | Rotation Cooldown | 
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
-| Capital Ship | 5k-25k | 65% | 30% | 50 | 25 | 30 | 30 | 30 | 4bps | 38bps | 140bps | 2.5 Sec | 
-| Flagship | 10k-100k | 75% | 20% | 75 | 35 | 40 | 40 | 40 | 2bps | 36bps | 130bps | 5 Sec |  
+| Capital Ship | 5k-25k | 65% | 30% | 50 | 25 | 30 | 30 | 30 | 4bps | 15bps | 90bps | 2.5 Sec | 
+| Flagship | 10k-100k | 75% | 20% | 75 | 35 | 40 | 40 | 40 | 2bps | 14bps | 85bps | 5 Sec |  
