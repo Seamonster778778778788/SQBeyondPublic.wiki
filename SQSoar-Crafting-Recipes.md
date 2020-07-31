@@ -2,9 +2,9 @@ With the Advent of the temporary server and SQSoar existing on it, Here are the 
 
 # Ships
 
-##Yisheng Chaser
+## Yisheng Chaser
 
-![Yisheng Chaser Recipe](https://imgur.com/a/A1RuT8i)
+![Yisheng Chaser Recipe](https://imgur.com/j2WVNAz)
 
 ##Pathfinder
 
