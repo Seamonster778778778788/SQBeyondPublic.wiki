@@ -2,6 +2,15 @@ With the Advent of the temporary server and SQSoar existing on it, Here are the 
 
 # Ships
 
+Yisheng Chaser
+
+Pathfinder
+
+
+Blackguard
+
+Hyperion
+
 # Augments?
 
 # Other
