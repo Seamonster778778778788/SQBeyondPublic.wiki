@@ -14,6 +14,8 @@ With the Advent of the temporary server and SQSoar existing on it, Here are the 
 
 ![Blackguard Recipe](https://i.imgur.com/XwGd5dO.png)
 
+# Mechs
+
 ## Hyperion
 
 ![Hyperion Recipe](https://i.imgur.com/liemBtQ.png)
