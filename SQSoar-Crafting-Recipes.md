@@ -4,7 +4,7 @@ With the Advent of the temporary server and SQSoar existing on it, Here are the 
 
 ##Yisheng Chaser
 
-![Yisheng Chaser Recipe](https://imgur.com/2BpZO2V)
+![Yisheng Chaser Recipe](https://imgur.com/a/A1RuT8i)
 
 ##Pathfinder
 
