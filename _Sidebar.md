@@ -1,3 +1,9 @@
+## StarQuest Temp Server
+
+* [Home](https://github.com/Pairjax/SQBeyondPublic/wiki)
+* [Rules](https://docs.google.com/document/d/1wC3VlrCYJaegITW3ct8ipa6_J5XlxbdGDYlq-kCEFMU/edit)
+* [SQ Soar Crafting](https://github.com/Seamonster778778778788/SQBeyondPublic/wiki/SQSoar-Crafting-Recipes)
+
 ## StarQuest Basics
 
 * [Home](https://github.com/Pairjax/SQBeyondPublic/wiki)
