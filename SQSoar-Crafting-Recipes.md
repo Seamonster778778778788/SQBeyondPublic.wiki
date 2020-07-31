@@ -4,20 +4,20 @@ With the Advent of the temporary server and SQSoar existing on it, Here are the 
 
 ## Yisheng Chaser
 
-![Yisheng Chaser Recipe](https://imgur.com/j2WVNAz)
+![Yisheng Chaser Recipe](https://i.imgur.com/j2WVNAz.png)
 
-##Pathfinder
+## Pathfinder
 
-![Pathfinder Recipe](https://imgur.com/gO8yNWY)
+![Pathfinder Recipe](https://i.imgur.com/gsteXxl.png)
 
-##Blackguard
+## Blackguard
 
-![Blackguard Recipe](https://imgur.com/NirrV7t)
+![Blackguard Recipe](https://i.imgur.com/XwGd5dO.png)
 
-##Hyperion
+## Hyperion
 
-![Hyperion Recipe](https://imgur.com/olkcRsn)
+![Hyperion Recipe](https://i.imgur.com/liemBtQ.png)
 
-# Augments?
-
-# Other
+# Modules
+Ships come with modules pre-installed, but you can remove them and change them around.
+There are plans to enable some of the other ones that exist for crafting in the future.
